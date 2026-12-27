@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-27T11:10:07Z",
+ "fetched": "2026-12-27T20:40:08Z",
  "games": [
   {
    "id": "632470",
@@ -10,7 +10,7 @@
    "mc": 97,
    "rating": "Very Positive",
    "ratingPct": 92,
-   "ratingCount": 59056,
+   "ratingCount": 59063,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/632470/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/header.jpg",
@@ -46,22 +46,22 @@
     },
     {
      "shop": "MacGameStore",
-     "price": 8.38,
-     "regular": 37.3,
+     "price": 8.4,
+     "regular": 37.39,
      "cut": 78,
      "url": "https://itad.link/01950b61-20a8-7117-9aa6-5d525faf0367/?app=bc8ok8"
     },
     {
      "shop": "WinGameStore",
-     "price": 8.38,
-     "regular": 37.3,
+     "price": 8.4,
+     "regular": 37.39,
      "cut": 78,
      "url": "https://itad.link/01905a31-ed90-70ec-af68-c7d2155fa372/?app=bc8ok8"
     },
     {
      "shop": "GamesPlanet US",
-     "price": 8.83,
-     "regular": 37.3,
+     "price": 8.85,
+     "regular": 37.39,
      "cut": 76,
      "url": "https://itad.link/018d9386-4e5d-715f-a47b-15779d67d618/?app=bc8ok8"
     },
@@ -102,8 +102,8 @@
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 9.92,
-     "regular": 41.76,
+     "price": 9.94,
+     "regular": 41.86,
      "cut": 76,
      "url": "https://itad.link/018d9386-4e5d-715f-a47b-15779b432cac/?app=bc8ok8"
     },
@@ -182,7 +182,7 @@
    "mc": 94,
    "rating": "Very Positive",
    "ratingPct": 86,
-   "ratingCount": 12100,
+   "ratingCount": 12102,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/373420/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/373420/header.jpg",
@@ -206,31 +206,6 @@
    "slug": "divinity-original-sin-enhanced-edition-373420"
   },
   {
-   "id": "773740",
-   "title": "Overpass",
-   "price": 7.39,
-   "orig": 14.79,
-   "disc": 50,
-   "mc": 62,
-   "rating": "Mixed",
-   "ratingPct": 48,
-   "ratingCount": 124,
-   "store": "Steam",
-   "url": "https://store.steampowered.com/app/773740/",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/773740/header.jpg",
-   "low": 4.43,
-   "shops": [
-    {
-     "shop": "Steam",
-     "price": 7.39,
-     "regular": 14.79,
-     "cut": 50,
-     "url": "https://itad.link/018d9386-a7f8-73f5-8ce6-5722dcd1ff9e/?app=bc8ok8"
-    }
-   ],
-   "slug": "overpass-773740"
-  },
-  {
    "id": "1238820",
    "title": "Battlefield 3",
    "price": 1.99,
@@ -239,7 +214,7 @@
    "mc": 89,
    "rating": "Mostly Positive",
    "ratingPct": 70,
-   "ratingCount": 5716,
+   "ratingCount": 5717,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/1238820/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238820/header.jpg",
@@ -278,7 +253,7 @@
    "mc": 96,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 96,
-   "ratingCount": 60279,
+   "ratingCount": 60287,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/70/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/70/header.jpg",
@@ -303,7 +278,7 @@
    "mc": 91,
    "rating": "Very Positive",
    "ratingPct": 94,
-   "ratingCount": 19643,
+   "ratingCount": 19645,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/1336490/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1336490/header.jpg",
@@ -346,15 +321,15 @@
     },
     {
      "shop": "GamesPlanet US",
-     "price": 27.97,
-     "regular": 27.97,
+     "price": 28.04,
+     "regular": 28.04,
      "cut": 0,
      "url": "https://itad.link/018d9386-171b-71b4-a5ac-f5478aa7f9cf/?app=bc8ok8"
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 29.83,
-     "regular": 29.83,
+     "price": 29.9,
+     "regular": 29.9,
      "cut": 0,
      "url": "https://itad.link/018d9386-171b-71b4-a5ac-f5478ab20cb2/?app=bc8ok8"
     },
@@ -391,7 +366,7 @@
    "mc": 88,
    "rating": "Very Positive",
    "ratingPct": 86,
-   "ratingCount": 48151,
+   "ratingCount": 48158,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/1238840/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238840/header.jpg",
@@ -466,8 +441,8 @@
     },
     {
      "shop": "GamesPlanet US",
-     "price": 7.68,
-     "regular": 13.98,
+     "price": 7.7,
+     "regular": 14.01,
      "cut": 45,
      "url": "https://itad.link/019ce2fe-7753-71ef-a00a-5b3791fd6ad4/?app=bc8ok8"
     },
@@ -494,8 +469,8 @@
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 7.93,
-     "regular": 14.31,
+     "price": 7.94,
+     "regular": 14.34,
      "cut": 45,
      "url": "https://itad.link/019ce2fe-5293-7355-a4eb-40abfccf1bf0/?app=bc8ok8"
     },
@@ -557,8 +532,8 @@
     },
     {
      "shop": "WinGameStore",
-     "price": 11.18,
-     "regular": 11.18,
+     "price": 11.21,
+     "regular": 11.21,
      "cut": 0,
      "url": "https://itad.link/019ce334-fc3b-72d2-8fb8-252d2eb4eceb/?app=bc8ok8"
     },
@@ -603,7 +578,7 @@
    "mc": 91,
    "rating": "Very Positive",
    "ratingPct": 91,
-   "ratingCount": 13707,
+   "ratingCount": 13708,
    "store": "Fanatical",
    "url": "https://itad.link/01a20df5-c573-7299-a026-2b5ece95d1be/?app=bc8ok8",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238010/header.jpg",
@@ -619,7 +594,7 @@
     {
      "shop": "WinGameStore",
      "price": 1.86,
-     "regular": 18.64,
+     "regular": 18.69,
      "cut": 90,
      "url": "https://itad.link/018d9386-4c1b-7090-b353-d86475e0df0f/?app=bc8ok8"
     },
@@ -667,15 +642,15 @@
     },
     {
      "shop": "GamesPlanet US",
-     "price": 16.78,
-     "regular": 18.64,
+     "price": 16.82,
+     "regular": 18.69,
      "cut": 10,
      "url": "https://itad.link/018d9386-4c1a-725d-8248-ed8e5c17f5b5/?app=bc8ok8"
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 17.71,
-     "regular": 19.68,
+     "price": 17.75,
+     "regular": 19.73,
      "cut": 10,
      "url": "https://itad.link/018d9386-4c1a-725d-8248-ed8e593ed5e7/?app=bc8ok8"
     },
@@ -748,7 +723,7 @@
    "mc": 96,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 97,
-   "ratingCount": 92955,
+   "ratingCount": 92966,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/220/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/header.jpg",
@@ -773,7 +748,7 @@
    "mc": 90,
    "rating": "Very Positive",
    "ratingPct": 88,
-   "ratingCount": 30264,
+   "ratingCount": 30269,
    "store": "Epic Game Store",
    "url": "https://itad.link/018d959f-81ce-7260-a80a-67a280703c10/?app=bc8ok8",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286690/header.jpg",
@@ -816,8 +791,8 @@
     },
     {
      "shop": "GamesPlanet US",
-     "price": 2.79,
-     "regular": 18.64,
+     "price": 2.8,
+     "regular": 18.69,
      "cut": 85,
      "url": "https://itad.link/018d9386-96bf-7162-95f0-a5b4e29ac157/?app=bc8ok8"
     },
@@ -844,8 +819,8 @@
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 3.09,
-     "regular": 17.89,
+     "price": 3.1,
+     "regular": 17.93,
      "cut": 83,
      "url": "https://itad.link/018d9386-96bf-7162-95f0-a5b4df666105/?app=bc8ok8"
     },
@@ -901,7 +876,7 @@
    "mc": 90,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 95,
-   "ratingCount": 79122,
+   "ratingCount": 79124,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/8930/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8930/header.jpg",
@@ -930,8 +905,8 @@
     },
     {
      "shop": "MacGameStore",
-     "price": 6.98,
-     "regular": 27.93,
+     "price": 6.99,
+     "regular": 28,
      "cut": 75,
      "url": "https://itad.link/018d9386-c6eb-7053-be7f-e7e56d330b05/?app=bc8ok8"
     },
@@ -958,22 +933,22 @@
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 21.47,
-     "regular": 23.86,
+     "price": 21.52,
+     "regular": 23.91,
      "cut": 10,
      "url": "https://itad.link/018d9386-c6ea-7102-a69e-ee775c175f0d/?app=bc8ok8"
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 23.86,
-     "regular": 23.86,
+     "price": 23.91,
+     "regular": 23.91,
      "cut": 0,
      "url": "https://itad.link/018d9386-3e7b-7334-9478-c7b062b9a26d/?app=bc8ok8"
     },
     {
      "shop": "GamesPlanet US",
-     "price": 25.17,
-     "regular": 27.97,
+     "price": 25.23,
+     "regular": 28.04,
      "cut": 10,
      "url": "https://itad.link/018d9386-3de2-703c-a008-bbe8560abdb7/?app=bc8ok8"
     },
@@ -993,15 +968,15 @@
     },
     {
      "shop": "GamesPlanet US",
-     "price": 27.97,
-     "regular": 27.97,
+     "price": 28.04,
+     "regular": 28.04,
      "cut": 0,
      "url": "https://itad.link/018d9386-3e7b-7334-9478-c7b0641f99a1/?app=bc8ok8"
     },
     {
      "shop": "WinGameStore",
-     "price": 27.97,
-     "regular": 27.97,
+     "price": 28.04,
+     "regular": 28.04,
      "cut": 0,
      "url": "https://itad.link/018d9386-c6eb-7053-be7f-e7e5756f19a0/?app=bc8ok8"
     },
@@ -1182,7 +1157,7 @@
    "mc": 95,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 98,
-   "ratingCount": 175946,
+   "ratingCount": 175952,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/620/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/header.jpg",
@@ -1207,7 +1182,7 @@
    "mc": 89,
    "rating": "Very Positive",
    "ratingPct": 90,
-   "ratingCount": 123656,
+   "ratingCount": 123661,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/49520/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/49520/header.jpg",
@@ -1222,8 +1197,8 @@
     },
     {
      "shop": "MacGameStore",
-     "price": 4.65,
-     "regular": 18.64,
+     "price": 4.67,
+     "regular": 18.69,
      "cut": 75,
      "url": "https://itad.link/018d9386-3450-713f-a5c1-1fab8a40bbe2/?app=bc8ok8"
     },
@@ -1264,36 +1239,36 @@
     },
     {
      "shop": "GamesPlanet US",
-     "price": 16.78,
-     "regular": 18.64,
+     "price": 16.82,
+     "regular": 18.69,
      "cut": 10,
      "url": "https://itad.link/018d9386-3450-713f-a5c1-1fab810eccd6/?app=bc8ok8"
     },
     {
      "shop": "WinGameStore",
-     "price": 17.71,
-     "regular": 18.64,
+     "price": 17.75,
+     "regular": 18.69,
      "cut": 5,
      "url": "https://itad.link/018d9386-3450-713f-a5c1-1fab91ac3a78/?app=bc8ok8"
     },
     {
      "shop": "GamesPlanet US",
-     "price": 18.64,
-     "regular": 18.64,
+     "price": 18.69,
+     "regular": 18.69,
      "cut": 0,
      "url": "https://itad.link/018d9386-358e-7086-a05e-e0767fd0bdbb/?app=bc8ok8"
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 21.47,
-     "regular": 23.86,
+     "price": 21.52,
+     "regular": 23.91,
      "cut": 10,
      "url": "https://itad.link/018d9386-3450-713f-a5c1-1fab7e8bda06/?app=bc8ok8"
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 23.86,
-     "regular": 23.86,
+     "price": 23.91,
+     "regular": 23.91,
      "cut": 0,
      "url": "https://itad.link/018d9386-358e-7086-a05e-e0767c1290e0/?app=bc8ok8"
     },
@@ -1407,7 +1382,7 @@
    "mc": 89,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 96,
-   "ratingCount": 20531,
+   "ratingCount": 20534,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/1388770/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388770/header.jpg",
@@ -1432,7 +1407,7 @@
    "mc": 87,
    "rating": "Very Positive",
    "ratingPct": 93,
-   "ratingCount": 14095,
+   "ratingCount": 14096,
    "store": "Epic Game Store",
    "url": "https://itad.link/018d959f-81cd-7093-8988-966a171b7cab/?app=bc8ok8",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40800/header.jpg",
@@ -1454,17 +1429,10 @@
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 13.12,
-     "regular": 13.12,
+     "price": 13.15,
+     "regular": 13.15,
      "cut": 0,
      "url": "https://itad.link/018d9386-d783-73fd-8b08-35213b6a3360/?app=bc8ok8"
-    },
-    {
-     "shop": "GamesPlanet US",
-     "price": 13.98,
-     "regular": 13.98,
-     "cut": 0,
-     "url": "https://itad.link/018d9386-d783-73fd-8b08-35213e520c6b/?app=bc8ok8"
     },
     {
      "shop": "GamesPlanet FR",
@@ -1486,6 +1454,13 @@
      "regular": 13.99,
      "cut": 0,
      "url": "https://itad.link/018d9386-d783-73fd-8b08-352140c08faa/?app=bc8ok8"
+    },
+    {
+     "shop": "GamesPlanet US",
+     "price": 14.01,
+     "regular": 14.01,
+     "cut": 0,
+     "url": "https://itad.link/018d9386-d783-73fd-8b08-35213e520c6b/?app=bc8ok8"
     }
    ],
    "steamPrice": 1.11,
@@ -1500,7 +1475,7 @@
    "mc": 88,
    "rating": "Very Positive",
    "ratingPct": 91,
-   "ratingCount": 13303,
+   "ratingCount": 13307,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/48000/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/48000/header.jpg",
@@ -1539,7 +1514,7 @@
    "mc": 80,
    "rating": "Very Positive",
    "ratingPct": 94,
-   "ratingCount": 159,
+   "ratingCount": 160,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/1458300/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1458300/header.jpg",
@@ -1698,7 +1673,7 @@
    "mc": 81,
    "rating": "Mostly Positive",
    "ratingPct": 71,
-   "ratingCount": 36048,
+   "ratingCount": 36050,
    "store": "EA Store",
    "url": "https://itad.link/018d9386-2e98-73dd-aab8-3301120e75f3/?app=bc8ok8",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238810/header.jpg",
@@ -1731,7 +1706,7 @@
    "mc": 87,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 96,
-   "ratingCount": 24817,
+   "ratingCount": 24821,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/304430/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/header.jpg",
@@ -1820,29 +1795,29 @@
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 11.92,
-     "regular": 11.92,
+     "price": 11.95,
+     "regular": 11.95,
      "cut": 0,
      "url": "https://itad.link/018d9386-3de1-73e7-bf04-974b2881b78e/?app=bc8ok8"
     },
     {
      "shop": "MacGameStore",
-     "price": 18.61,
-     "regular": 18.61,
+     "price": 18.65,
+     "regular": 18.65,
      "cut": 0,
      "url": "https://itad.link/018d9386-c6e5-73c2-a661-23fd9df12912/?app=bc8ok8"
     },
     {
      "shop": "GamesPlanet US",
-     "price": 18.64,
-     "regular": 18.64,
+     "price": 18.69,
+     "regular": 18.69,
      "cut": 0,
      "url": "https://itad.link/018d9386-3de1-73e7-bf04-974b2976b790/?app=bc8ok8"
     },
     {
      "shop": "WinGameStore",
-     "price": 18.64,
-     "regular": 18.64,
+     "price": 18.69,
+     "regular": 18.69,
      "cut": 0,
      "url": "https://itad.link/0194669f-3546-7342-8763-a3b1f8d5bc88/?app=bc8ok8"
     },
@@ -1872,7 +1847,7 @@
    "mc": 86,
    "rating": "Mostly Positive",
    "ratingPct": 78,
-   "ratingCount": 18124,
+   "ratingCount": 18128,
    "store": "GreenManGaming",
    "url": "https://itad.link/018d9386-f73f-7287-874d-6e60191772fd/?app=bc8ok8",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/612880/header.jpg",
@@ -1909,7 +1884,7 @@
     {
      "shop": "GamesPlanet UK",
      "price": 4.29,
-     "regular": 29.83,
+     "regular": 29.9,
      "cut": 86,
      "url": "https://itad.link/018d9386-f73f-7287-874d-6e6016497d0e/?app=bc8ok8"
     },
@@ -1936,8 +1911,8 @@
     },
     {
      "shop": "GamesPlanet US",
-     "price": 5.25,
-     "regular": 37.3,
+     "price": 5.26,
+     "regular": 37.39,
      "cut": 86,
      "url": "https://itad.link/018d9386-f73f-7287-874d-6e60176e1296/?app=bc8ok8"
     },
@@ -1950,8 +1925,8 @@
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 26.84,
-     "regular": 29.83,
+     "price": 26.91,
+     "regular": 29.9,
      "cut": 10,
      "url": "https://itad.link/018dd311-1790-70aa-b22c-ba0c81681556/?app=bc8ok8"
     },
@@ -1971,8 +1946,8 @@
     },
     {
      "shop": "GamesPlanet US",
-     "price": 33.56,
-     "regular": 37.3,
+     "price": 33.65,
+     "regular": 37.39,
      "cut": 10,
      "url": "https://itad.link/018dd311-282c-714a-a11f-ac4af3f3ab87/?app=bc8ok8"
     }
@@ -2025,15 +2000,15 @@
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 13.31,
-     "regular": 14.79,
+     "price": 13.34,
+     "regular": 14.82,
      "cut": 10,
      "url": "https://itad.link/018d9386-88f9-7191-99fe-398e27a1e106/?app=bc8ok8"
     },
     {
      "shop": "GamesPlanet US",
-     "price": 13.42,
-     "regular": 14.91,
+     "price": 13.45,
+     "regular": 14.95,
      "cut": 10,
      "url": "https://itad.link/018d9386-88f9-7191-99fe-398e27f6ae7c/?app=bc8ok8"
     },
@@ -2098,7 +2073,7 @@
    "mc": 81,
    "rating": "Very Positive",
    "ratingPct": 83,
-   "ratingCount": 30039,
+   "ratingCount": 30041,
    "store": "EA Store",
    "url": "https://itad.link/018d9386-2e93-71f2-ae11-c89217e33f50/?app=bc8ok8",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238860/header.jpg",
@@ -2124,7 +2099,7 @@
    "mc": 88,
    "rating": "Very Positive",
    "ratingPct": 85,
-   "ratingCount": 108646,
+   "ratingCount": 108650,
    "store": "Fanatical",
    "url": "https://itad.link/01a1547a-b975-72db-a29c-9669ee8e5e99/?app=bc8ok8",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/header.jpg",
@@ -2146,15 +2121,15 @@
     },
     {
      "shop": "GamesPlanet US",
-     "price": 5.38,
-     "regular": 55.95,
+     "price": 5.39,
+     "regular": 56.09,
      "cut": 90,
      "url": "https://itad.link/018d9386-c7eb-73ea-8d79-fdcc1a30d261/?app=bc8ok8"
     },
     {
      "shop": "MacGameStore",
-     "price": 5.59,
-     "regular": 55.95,
+     "price": 5.6,
+     "regular": 56.09,
      "cut": 90,
      "url": "https://itad.link/018d9386-c7eb-73ea-8d79-fdcc20950b48/?app=bc8ok8"
     },
@@ -2174,8 +2149,8 @@
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 5.79,
-     "regular": 59.67,
+     "price": 5.8,
+     "regular": 59.8,
      "cut": 90,
      "url": "https://itad.link/018d9386-c7eb-73ea-8d79-fdcc191fec4b/?app=bc8ok8"
     },
@@ -2258,8 +2233,8 @@
     },
     {
      "shop": "WinGameStore",
-     "price": 55.95,
-     "regular": 55.95,
+     "price": 56.09,
+     "regular": 56.09,
      "cut": 0,
      "url": "https://itad.link/018d9386-c7ec-733e-9a3a-4e4efd6c59c9/?app=bc8ok8"
     },
@@ -2389,8 +2364,8 @@
     },
     {
      "shop": "WinGameStore",
-     "price": 2.32,
-     "regular": 23.31,
+     "price": 2.33,
+     "regular": 23.36,
      "cut": 90,
      "url": "https://itad.link/01a05e82-0f18-707e-b16a-0fe8555bd596/?app=bc8ok8"
     },
@@ -2410,8 +2385,8 @@
     },
     {
      "shop": "GamesPlanet US",
-     "price": 19.81,
-     "regular": 23.31,
+     "price": 19.86,
+     "regular": 23.36,
      "cut": 15,
      "url": "https://itad.link/019f043f-2dc9-724a-ab61-6306e5d51e2d/?app=bc8ok8"
     },
@@ -2424,8 +2399,8 @@
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 22.82,
-     "regular": 26.84,
+     "price": 22.87,
+     "regular": 26.91,
      "cut": 15,
      "url": "https://itad.link/019f043f-147f-72d9-af27-eb56da40abb3/?app=bc8ok8"
     }
@@ -2436,7 +2411,7 @@
   {
    "id": "418240",
    "title": "Shadow Tactics: Blades of the Shogun",
-   "price": 2.32,
+   "price": 2.33,
    "orig": 39.99,
    "disc": 94,
    "mc": 85,
@@ -2450,15 +2425,15 @@
    "shops": [
     {
      "shop": "MacGameStore",
-     "price": 2.32,
-     "regular": 37.3,
+     "price": 2.33,
+     "regular": 37.39,
      "cut": 94,
      "url": "https://itad.link/018d9386-c4b7-72dd-a3cd-49d525d944d0/?app=bc8ok8"
     },
     {
      "shop": "WinGameStore",
-     "price": 2.32,
-     "regular": 37.3,
+     "price": 2.33,
+     "regular": 37.39,
      "cut": 94,
      "url": "https://itad.link/018d9386-c4b7-72dd-a3cd-49d52b4877a3/?app=bc8ok8"
     },
@@ -2541,15 +2516,15 @@
     },
     {
      "shop": "ZOOM Platform",
-     "price": 27.97,
-     "regular": 37.3,
+     "price": 28.04,
+     "regular": 37.39,
      "cut": 25,
      "url": "https://itad.link/019483fb-51a1-7165-ae8e-f95b25c60ade/?app=bc8ok8"
     },
     {
      "shop": "GamesPlanet US",
-     "price": 31.7,
-     "regular": 37.3,
+     "price": 31.78,
+     "regular": 37.39,
      "cut": 15,
      "url": "https://itad.link/018d9386-c4b7-72dd-a3cd-49d5216e1652/?app=bc8ok8"
     },
@@ -2576,8 +2551,8 @@
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 35.5,
-     "regular": 41.76,
+     "price": 35.58,
+     "regular": 41.86,
      "cut": 15,
      "url": "https://itad.link/018d9386-c4b7-72dd-a3cd-49d51feb4f2b/?app=bc8ok8"
     },
@@ -2608,7 +2583,7 @@
    "mc": 86,
    "rating": "Very Positive",
    "ratingPct": 92,
-   "ratingCount": 33273,
+   "ratingCount": 33276,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/391220/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391220/header.jpg",
@@ -2633,7 +2608,7 @@
    "mc": 93,
    "rating": "Very Positive",
    "ratingPct": 94,
-   "ratingCount": 5340,
+   "ratingCount": 5339,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/4560/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4560/header.jpg",
@@ -2702,7 +2677,7 @@
    "mc": 84,
    "rating": "Very Positive",
    "ratingPct": 92,
-   "ratingCount": 39610,
+   "ratingCount": 39611,
    "store": "Fanatical",
    "url": "https://itad.link/018d9386-68bb-7338-9df4-7503b2bcf5c7/?app=bc8ok8",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/header.jpg",
@@ -2801,29 +2776,29 @@
     },
     {
      "shop": "GamesPlanet US",
-     "price": 25.17,
-     "regular": 27.97,
+     "price": 25.23,
+     "regular": 28.04,
      "cut": 10,
      "url": "https://itad.link/018d9386-68bb-7338-9df4-7503ca68b6d7/?app=bc8ok8"
     },
     {
      "shop": "GamesPlanet US",
-     "price": 25.17,
-     "regular": 27.97,
+     "price": 25.23,
+     "regular": 28.04,
      "cut": 10,
      "url": "https://itad.link/018d9386-68bc-73bf-8214-19affb6bdff5/?app=bc8ok8"
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 26.84,
-     "regular": 29.83,
+     "price": 26.91,
+     "regular": 29.9,
      "cut": 10,
      "url": "https://itad.link/018d9386-68bb-7338-9df4-7503c9bf5d02/?app=bc8ok8"
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 26.84,
-     "regular": 29.83,
+     "price": 26.91,
+     "regular": 29.9,
      "cut": 10,
      "url": "https://itad.link/018d9386-68bc-73bf-8214-19affb47eb75/?app=bc8ok8"
     },
@@ -2925,29 +2900,29 @@
     },
     {
      "shop": "MacGameStore",
-     "price": 2.79,
-     "regular": 18.64,
+     "price": 2.8,
+     "regular": 18.69,
      "cut": 85,
      "url": "https://itad.link/018d9386-d39f-72af-8772-60711aaee18f/?app=bc8ok8"
     },
     {
      "shop": "WinGameStore",
-     "price": 2.79,
-     "regular": 18.64,
+     "price": 2.8,
+     "regular": 18.69,
      "cut": 85,
      "url": "https://itad.link/018d9386-d39f-72af-8772-60711c295159/?app=bc8ok8"
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 16.64,
-     "regular": 18.49,
+     "price": 16.68,
+     "regular": 18.53,
      "cut": 10,
      "url": "https://itad.link/018d9386-d39f-72af-8772-60711e49395d/?app=bc8ok8"
     },
     {
      "shop": "GamesPlanet US",
-     "price": 16.78,
-     "regular": 18.64,
+     "price": 16.82,
+     "regular": 18.69,
      "cut": 10,
      "url": "https://itad.link/018d9386-d39f-72af-8772-60711d304e6b/?app=bc8ok8"
     },
@@ -3030,7 +3005,7 @@
    "mc": 87,
    "rating": "Very Positive",
    "ratingPct": 89,
-   "ratingCount": 33719,
+   "ratingCount": 33727,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/1693980/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1693980/header.jpg",
@@ -3151,15 +3126,15 @@
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 1.07,
-     "regular": 11.92,
+     "price": 1.08,
+     "regular": 11.95,
      "cut": 91,
      "url": "https://itad.link/018d9386-a28f-735e-9866-502b5b83ea31/?app=bc8ok8"
     },
     {
      "shop": "GamesPlanet US",
      "price": 1.08,
-     "regular": 12.11,
+     "regular": 12.14,
      "cut": 91,
      "url": "https://itad.link/018d9386-a28f-735e-9866-502b5df5d1e5/?app=bc8ok8"
     },
@@ -3176,6 +3151,13 @@
      "regular": 12.99,
      "cut": 91,
      "url": "https://itad.link/018d9386-a28f-735e-9866-502b5d3495d6/?app=bc8ok8"
+    },
+    {
+     "shop": "Playsum",
+     "price": 1.18,
+     "regular": 12.99,
+     "cut": 91,
+     "url": "https://itad.link/01a2b7fd-1a25-735c-80c6-7032eeb579a5/?app=bc8ok8"
     },
     {
      "shop": "IndieGala Store",
@@ -3207,15 +3189,15 @@
     },
     {
      "shop": "MacGameStore",
-     "price": 12.11,
-     "regular": 12.11,
+     "price": 12.14,
+     "regular": 12.14,
      "cut": 0,
      "url": "https://itad.link/018d9386-a28f-735e-9866-502b62efdde0/?app=bc8ok8"
     },
     {
      "shop": "WinGameStore",
-     "price": 12.11,
-     "regular": 12.11,
+     "price": 12.14,
+     "regular": 12.14,
      "cut": 0,
      "url": "https://itad.link/018d9386-a28f-735e-9866-502b668ae23f/?app=bc8ok8"
     },
@@ -3260,7 +3242,7 @@
    "mc": 83,
    "rating": "Very Positive",
    "ratingPct": 88,
-   "ratingCount": 34302,
+   "ratingCount": 34304,
    "store": "Fanatical",
    "url": "https://itad.link/018d9386-b12a-73f8-b31d-02128a369895/?app=bc8ok8",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/233450/header.jpg",
@@ -3324,29 +3306,29 @@
     },
     {
      "shop": "GamesPlanet US",
-     "price": 2.79,
-     "regular": 27.97,
+     "price": 2.8,
+     "regular": 28.04,
      "cut": 90,
      "url": "https://itad.link/018d9386-b12a-73f8-b31d-021274ed58e4/?app=bc8ok8"
     },
     {
      "shop": "MacGameStore",
-     "price": 2.79,
-     "regular": 27.97,
+     "price": 2.8,
+     "regular": 28.04,
      "cut": 90,
      "url": "https://itad.link/018d9386-b12a-73f8-b31d-0212770fa37e/?app=bc8ok8"
     },
     {
      "shop": "WinGameStore",
-     "price": 2.79,
-     "regular": 27.97,
+     "price": 2.8,
+     "regular": 28.04,
      "cut": 90,
      "url": "https://itad.link/018d9386-b12a-73f8-b31d-021279b8c800/?app=bc8ok8"
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 2.98,
-     "regular": 29.83,
+     "price": 2.99,
+     "regular": 29.9,
      "cut": 90,
      "url": "https://itad.link/018d9386-b12a-73f8-b31d-021272fbd814/?app=bc8ok8"
     },
@@ -3427,15 +3409,15 @@
     },
     {
      "shop": "GamesPlanet US",
-     "price": 5.59,
-     "regular": 13.98,
+     "price": 5.6,
+     "regular": 14.01,
      "cut": 60,
      "url": "https://itad.link/018d9386-8542-7325-a6fe-7c86ea55ae31/?app=bc8ok8"
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 11.92,
-     "regular": 11.92,
+     "price": 11.95,
+     "regular": 11.95,
      "cut": 0,
      "url": "https://itad.link/018d9386-8542-7325-a6fe-7c86e78ff1d2/?app=bc8ok8"
     }
@@ -3473,8 +3455,8 @@
     },
     {
      "shop": "WinGameStore",
-     "price": 4.65,
-     "regular": 46.62,
+     "price": 4.67,
+     "regular": 46.74,
      "cut": 90,
      "url": "https://itad.link/018d9386-7e2f-73d5-8de1-305ee7754106/?app=bc8ok8"
     },
@@ -3540,7 +3522,7 @@
    "mc": 82,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 95,
-   "ratingCount": 18443,
+   "ratingCount": 18445,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/413410/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413410/header.jpg",
@@ -3572,7 +3554,7 @@
    "mc": 84,
    "rating": "Very Positive",
    "ratingPct": 94,
-   "ratingCount": 6757,
+   "ratingCount": 6759,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/1054490/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1054490/header.jpg",
@@ -3639,7 +3621,7 @@
    "mc": 86,
    "rating": "Very Positive",
    "ratingPct": 91,
-   "ratingCount": 43395,
+   "ratingCount": 43401,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/1328670/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328670/header.jpg",
@@ -3678,7 +3660,7 @@
    "mc": 86,
    "rating": "Mostly Positive",
    "ratingPct": 72,
-   "ratingCount": 59169,
+   "ratingCount": 59172,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/1142710/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142710/header.jpg",
@@ -3700,17 +3682,10 @@
     },
     {
      "shop": "GamesPlanet US",
-     "price": 8.12,
-     "regular": 55.95,
+     "price": 8.14,
+     "regular": 56.09,
      "cut": 85,
      "url": "https://itad.link/018d9386-e3d3-723f-925b-0d327c8c893c/?app=bc8ok8"
-    },
-    {
-     "shop": "WinGameStore",
-     "price": 8.38,
-     "regular": 55.95,
-     "cut": 85,
-     "url": "https://itad.link/018d9386-e3d3-723f-925b-0d327b90bf64/?app=bc8ok8"
     },
     {
      "shop": "Fanatical",
@@ -3720,11 +3695,11 @@
      "url": "https://itad.link/018d9386-e3d3-723f-925b-0d32891a722c/?app=bc8ok8"
     },
     {
-     "shop": "GamesPlanet UK",
-     "price": 8.7,
-     "regular": 59.67,
+     "shop": "WinGameStore",
+     "price": 8.4,
+     "regular": 56.09,
      "cut": 85,
-     "url": "https://itad.link/018d9386-e3d3-723f-925b-0d327a819797/?app=bc8ok8"
+     "url": "https://itad.link/018d9386-e3d3-723f-925b-0d327b90bf64/?app=bc8ok8"
     },
     {
      "shop": "GamesPlanet FR",
@@ -3739,6 +3714,13 @@
      "regular": 59.99,
      "cut": 85,
      "url": "https://itad.link/018d9386-e3d3-723f-925b-0d327d6859d5/?app=bc8ok8"
+    },
+    {
+     "shop": "GamesPlanet UK",
+     "price": 8.72,
+     "regular": 59.8,
+     "cut": 85,
+     "url": "https://itad.link/018d9386-e3d3-723f-925b-0d327a819797/?app=bc8ok8"
     },
     {
      "shop": "Epic Game Store",
@@ -3787,7 +3769,7 @@
    "mc": 74,
    "rating": "Mostly Positive",
    "ratingPct": 76,
-   "ratingCount": 6964,
+   "ratingCount": 6965,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/1233570/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1233570/header.jpg",
@@ -3826,7 +3808,7 @@
    "mc": 83,
    "rating": "Very Positive",
    "ratingPct": 88,
-   "ratingCount": 17730,
+   "ratingCount": 17735,
    "store": "Epic Game Store",
    "url": "https://itad.link/018d959f-81b6-7174-9ad4-4d23a36e3659/?app=bc8ok8",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/header.jpg",
@@ -3863,7 +3845,7 @@
     {
      "shop": "WinGameStore",
      "price": 1.86,
-     "regular": 13.98,
+     "regular": 14.01,
      "cut": 87,
      "url": "https://itad.link/018d9386-1f04-7314-b1ff-798f8b132617/?app=bc8ok8"
     },
@@ -3925,15 +3907,15 @@
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 13.6,
-     "regular": 13.6,
+     "price": 13.63,
+     "regular": 13.63,
      "cut": 0,
      "url": "https://itad.link/018d9386-1f04-7314-b1ff-798f79621c3f/?app=bc8ok8"
     },
     {
      "shop": "GamesPlanet US",
-     "price": 13.98,
-     "regular": 13.98,
+     "price": 14.01,
+     "regular": 14.01,
      "cut": 0,
      "url": "https://itad.link/018d9386-1f04-7314-b1ff-798f7c3c6a22/?app=bc8ok8"
     }
@@ -3972,15 +3954,15 @@
     },
     {
      "shop": "GamesPlanet US",
-     "price": 2.21,
-     "regular": 9.32,
+     "price": 2.22,
+     "regular": 9.34,
      "cut": 76,
      "url": "https://itad.link/019d4446-d7a2-70a3-b345-83e11398fd1f/?app=bc8ok8"
     },
     {
      "shop": "WinGameStore",
-     "price": 2.32,
-     "regular": 9.32,
+     "price": 2.33,
+     "regular": 9.34,
      "cut": 75,
      "url": "https://itad.link/019d44a0-961d-723d-bda8-6a8427726425/?app=bc8ok8"
     },
@@ -4000,8 +3982,8 @@
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 2.41,
-     "regular": 10.13,
+     "price": 2.42,
+     "regular": 10.16,
      "cut": 76,
      "url": "https://itad.link/019d4446-b7d5-70d8-8682-913445284437/?app=bc8ok8"
     },
@@ -4067,7 +4049,7 @@
    "mc": 92,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 96,
-   "ratingCount": 254965,
+   "ratingCount": 254976,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/292030/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/header.jpg",
@@ -4106,7 +4088,7 @@
    "mc": 76,
    "rating": "Very Positive",
    "ratingPct": 84,
-   "ratingCount": 9356,
+   "ratingCount": 9357,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/960990/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960990/header.jpg",
@@ -4198,8 +4180,8 @@
     },
     {
      "shop": "GamesPlanet US",
-     "price": 16.78,
-     "regular": 18.64,
+     "price": 16.82,
+     "regular": 18.69,
      "cut": 10,
      "url": "https://itad.link/018d9386-30de-72f5-a886-ffaa9b13bb89/?app=bc8ok8"
     },
@@ -4219,15 +4201,15 @@
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 18.25,
-     "regular": 20.28,
+     "price": 18.29,
+     "regular": 20.33,
      "cut": 10,
      "url": "https://itad.link/018d9386-30de-72f5-a886-ffaa99e58341/?app=bc8ok8"
     },
     {
      "shop": "WinGameStore",
-     "price": 18.64,
-     "regular": 18.64,
+     "price": 18.69,
+     "regular": 18.69,
      "cut": 0,
      "url": "https://itad.link/018d9386-30de-72f5-a886-ffaaa37c4766/?app=bc8ok8"
     },
@@ -4278,7 +4260,7 @@
    "mc": 88,
    "rating": "Very Positive",
    "ratingPct": 87,
-   "ratingCount": 26504,
+   "ratingCount": 26507,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/20920/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/20920/header.jpg",
@@ -4324,7 +4306,7 @@
    "mc": 90,
    "rating": "Mostly Positive",
    "ratingPct": 77,
-   "ratingCount": 14947,
+   "ratingCount": 14956,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/2909400/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/header.jpg",
@@ -4416,7 +4398,7 @@
    "mc": 76,
    "rating": "Very Positive",
    "ratingPct": 81,
-   "ratingCount": 2405,
+   "ratingCount": 2406,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/1153640/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1153640/header.jpg",
@@ -4452,8 +4434,8 @@
     },
     {
      "shop": "GamesPlanet US",
-     "price": 3.25,
-     "regular": 23.31,
+     "price": 3.26,
+     "regular": 23.36,
      "cut": 86,
      "url": "https://itad.link/018d9386-7b02-7385-8924-4c619b153ee0/?app=bc8ok8"
     },
@@ -4473,8 +4455,8 @@
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 3.57,
-     "regular": 26.25,
+     "price": 3.58,
+     "regular": 26.31,
      "cut": 86,
      "url": "https://itad.link/018d9386-7b02-7385-8924-4c619a10c131/?app=bc8ok8"
     },
@@ -4518,7 +4500,7 @@
    "mc": 84,
    "rating": "Very Positive",
    "ratingPct": 88,
-   "ratingCount": 27817,
+   "ratingCount": 27823,
    "store": "Zapagames",
    "url": "https://itad.link/01a08df7-e405-737b-8e72-1f34105f9c97/?app=bc8ok8",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/870780/header.jpg",
@@ -4581,13 +4563,6 @@
      "url": "https://itad.link/019c0311-6680-7311-b4c8-715786b3ff7d/?app=bc8ok8"
     },
     {
-     "shop": "WinGameStore",
-     "price": 4,
-     "regular": 37.3,
-     "cut": 89,
-     "url": "https://itad.link/018d9386-4252-7021-8f5d-f28817219296/?app=bc8ok8"
-    },
-    {
      "shop": "Humble Store",
      "price": 4,
      "regular": 39.99,
@@ -4607,6 +4582,13 @@
      "regular": 39.99,
      "cut": 90,
      "url": "https://itad.link/01a26582-d688-7221-a351-5af217aceabb/?app=bc8ok8"
+    },
+    {
+     "shop": "WinGameStore",
+     "price": 4.01,
+     "regular": 37.39,
+     "cut": 89,
+     "url": "https://itad.link/018d9386-4252-7021-8f5d-f28817219296/?app=bc8ok8"
     },
     {
      "shop": "GOG",
@@ -4635,7 +4617,7 @@
    "mc": 82,
    "rating": "Very Positive",
    "ratingPct": 94,
-   "ratingCount": 6835,
+   "ratingCount": 6836,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/6860/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6860/header.jpg",
@@ -4713,7 +4695,7 @@
    "mc": 84,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 99,
-   "ratingCount": 24971,
+   "ratingCount": 24990,
    "store": "Fanatical",
    "url": "https://itad.link/01a115cc-ccb2-72d6-9880-aec5ee766fb8/?app=bc8ok8",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/header.jpg",
@@ -4792,7 +4774,7 @@
    "mc": 0,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 99,
-   "ratingCount": 9651,
+   "ratingCount": 9653,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/2291760/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2291760/header.jpg",
@@ -4817,7 +4799,7 @@
    "mc": 0,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 99,
-   "ratingCount": 8961,
+   "ratingCount": 8965,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/3097300/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097300/header.jpg",
@@ -4849,7 +4831,7 @@
    "mc": 0,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 99,
-   "ratingCount": 3715,
+   "ratingCount": 3717,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/2702170/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2702170/header.jpg",
@@ -4889,8 +4871,8 @@
     },
     {
      "shop": "GamesPlanet US",
-     "price": 1.63,
-     "regular": 18.64,
+     "price": 1.64,
+     "regular": 18.69,
      "cut": 91,
      "url": "https://itad.link/019ac650-ede9-728a-b5a6-2d5e4d7a599a/?app=bc8ok8"
     },
@@ -4911,7 +4893,7 @@
     {
      "shop": "GamesPlanet UK",
      "price": 1.77,
-     "regular": 19.99,
+     "regular": 20.04,
      "cut": 91,
      "url": "https://itad.link/019ac650-9363-731e-9b9c-e093485533a3/?app=bc8ok8"
     },
@@ -4952,15 +4934,15 @@
     },
     {
      "shop": "MacGameStore",
-     "price": 18.64,
-     "regular": 18.64,
+     "price": 18.69,
+     "regular": 18.69,
      "cut": 0,
      "url": "https://itad.link/019aeca6-bb77-7395-9c60-8febca102efd/?app=bc8ok8"
     },
     {
      "shop": "WinGameStore",
-     "price": 18.64,
-     "regular": 18.64,
+     "price": 18.69,
+     "regular": 18.69,
      "cut": 0,
      "url": "https://itad.link/019ae55b-2c59-71df-88db-1352432cb3ea/?app=bc8ok8"
     },
@@ -4998,7 +4980,7 @@
    "mc": 0,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 99,
-   "ratingCount": 3280,
+   "ratingCount": 3281,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/3376990/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3376990/header.jpg",
@@ -5030,7 +5012,7 @@
    "mc": 85,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 99,
-   "ratingCount": 2557,
+   "ratingCount": 2559,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/1696770/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1696770/header.jpg",
@@ -5087,7 +5069,7 @@
    "mc": 0,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 99,
-   "ratingCount": 2333,
+   "ratingCount": 2334,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/367570/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367570/header.jpg",
@@ -5137,7 +5119,7 @@
    "mc": 0,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 99,
-   "ratingCount": 2151,
+   "ratingCount": 2152,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/4585340/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4585340/header.jpg",
@@ -5177,31 +5159,6 @@
    "slug": "a-building-full-of-cats-1969080"
   },
   {
-   "id": "3618850",
-   "title": "Pronoun Palace",
-   "price": 18.44,
-   "orig": 20.49,
-   "disc": 10,
-   "mc": 0,
-   "rating": "Overwhelmingly Positive",
-   "ratingPct": 99,
-   "ratingCount": 1947,
-   "store": "Steam",
-   "url": "https://store.steampowered.com/app/3618850/",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3618850/header.jpg",
-   "low": 16.39,
-   "shops": [
-    {
-     "shop": "Steam",
-     "price": 18.44,
-     "regular": 20.49,
-     "cut": 10,
-     "url": "https://itad.link/019e92fd-5307-7107-b788-fb14e745e26a/?app=bc8ok8"
-    }
-   ],
-   "slug": "pronoun-palace-3618850"
-  },
-  {
    "id": "4259360",
    "title": "Milki Delivery",
    "price": 5.59,
@@ -5210,7 +5167,7 @@
    "mc": 80,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 99,
-   "ratingCount": 1946,
+   "ratingCount": 1956,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/4259360/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4259360/header.jpg",
@@ -5225,6 +5182,31 @@
     }
    ],
    "slug": "milki-delivery-4259360"
+  },
+  {
+   "id": "3618850",
+   "title": "Pronoun Palace",
+   "price": 18.44,
+   "orig": 20.49,
+   "disc": 10,
+   "mc": 0,
+   "rating": "Overwhelmingly Positive",
+   "ratingPct": 99,
+   "ratingCount": 1951,
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/3618850/",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3618850/header.jpg",
+   "low": 16.39,
+   "shops": [
+    {
+     "shop": "Steam",
+     "price": 18.44,
+     "regular": 20.49,
+     "cut": 10,
+     "url": "https://itad.link/019e92fd-5307-7107-b788-fb14e745e26a/?app=bc8ok8"
+    }
+   ],
+   "slug": "pronoun-palace-3618850"
   },
   {
    "id": "1035990",
@@ -5285,7 +5267,7 @@
    "mc": 0,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 99,
-   "ratingCount": 1745,
+   "ratingCount": 1748,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/3534790/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3534790/header.jpg",
@@ -5310,7 +5292,7 @@
    "mc": 0,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 99,
-   "ratingCount": 1559,
+   "ratingCount": 1562,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/3793580/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3793580/header.jpg",
@@ -5335,7 +5317,7 @@
    "mc": 0,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 99,
-   "ratingCount": 1544,
+   "ratingCount": 1561,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/4088360/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4088360/header.jpg",
@@ -5471,7 +5453,7 @@
    "mc": 0,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 99,
-   "ratingCount": 1015,
+   "ratingCount": 1016,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/1684410/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1684410/header.jpg",
@@ -5496,7 +5478,7 @@
    "mc": 0,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 99,
-   "ratingCount": 1003,
+   "ratingCount": 1005,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/4169820/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4169820/header.jpg",
@@ -5521,7 +5503,7 @@
    "mc": 0,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 99,
-   "ratingCount": 812,
+   "ratingCount": 814,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/3591360/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3591360/header.jpg",
@@ -5685,7 +5667,7 @@
    "mc": 0,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 99,
-   "ratingCount": 539,
+   "ratingCount": 540,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/3309750/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3309750/header.jpg",
@@ -5710,7 +5692,7 @@
    "mc": 0,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 99,
-   "ratingCount": 535,
+   "ratingCount": 536,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/2207440/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2207440/header.jpg",
@@ -5767,7 +5749,7 @@
    "mc": 89,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 98,
-   "ratingCount": 400043,
+   "ratingCount": 400061,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/413150/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg",
@@ -5813,7 +5795,7 @@
    "mc": 93,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 98,
-   "ratingCount": 144068,
+   "ratingCount": 144074,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/1145360/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/header.jpg",
@@ -5852,7 +5834,7 @@
    "mc": 86,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 98,
-   "ratingCount": 129558,
+   "ratingCount": 129561,
    "store": "Epic Game Store",
    "url": "https://itad.link/0193df73-2756-7294-bb15-333be0c1c95d/?app=bc8ok8",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/header.jpg",
@@ -5892,7 +5874,7 @@
    "mc": 90,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 98,
-   "ratingCount": 106776,
+   "ratingCount": 106782,
    "store": "IndieGala Store",
    "url": "https://itad.link/018dc81f-5896-73ab-9115-dab57e54edf3/?app=bc8ok8",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379780/header.jpg",
@@ -5911,20 +5893,6 @@
      "regular": 13.99,
      "cut": 28,
      "url": "https://itad.link/018d9386-2ca8-723b-ae4f-17075d17cb92/?app=bc8ok8"
-    },
-    {
-     "shop": "MacGameStore",
-     "price": 11.18,
-     "regular": 13.98,
-     "cut": 20,
-     "url": "https://itad.link/018dfc0d-a291-704f-9150-d0f7f3b715a0/?app=bc8ok8"
-    },
-    {
-     "shop": "WinGameStore",
-     "price": 11.18,
-     "regular": 13.98,
-     "cut": 20,
-     "url": "https://itad.link/018dcd7d-541b-720f-940b-c447c88fda9c/?app=bc8ok8"
     },
     {
      "shop": "GameBillet",
@@ -5983,6 +5951,20 @@
      "url": "https://itad.link/018dc70a-c51a-7065-a897-88eee9450162/?app=bc8ok8"
     },
     {
+     "shop": "MacGameStore",
+     "price": 11.21,
+     "regular": 14.01,
+     "cut": 20,
+     "url": "https://itad.link/018dfc0d-a291-704f-9150-d0f7f3b715a0/?app=bc8ok8"
+    },
+    {
+     "shop": "WinGameStore",
+     "price": 11.21,
+     "regular": 14.01,
+     "cut": 20,
+     "url": "https://itad.link/018dcd7d-541b-720f-940b-c447c88fda9c/?app=bc8ok8"
+    },
+    {
      "shop": "Muve",
      "price": 11.9,
      "regular": 11.9,
@@ -5995,13 +5977,6 @@
      "regular": 14.99,
      "cut": 20,
      "url": "https://itad.link/01953ccb-0405-7055-a708-42939d960cca/?app=bc8ok8"
-    },
-    {
-     "shop": "GamesPlanet US",
-     "price": 12.58,
-     "regular": 13.98,
-     "cut": 10,
-     "url": "https://itad.link/018dc708-d7bb-70ce-95fe-f7bcc9f17eb3/?app=bc8ok8"
     },
     {
      "shop": "GamesPlanet FR",
@@ -6018,9 +5993,16 @@
      "url": "https://itad.link/018dc72d-4f3a-7168-93ba-b39b75933944/?app=bc8ok8"
     },
     {
+     "shop": "GamesPlanet US",
+     "price": 12.61,
+     "regular": 14.01,
+     "cut": 10,
+     "url": "https://itad.link/018dc708-d7bb-70ce-95fe-f7bcc9f17eb3/?app=bc8ok8"
+    },
+    {
      "shop": "GamesPlanet UK",
-     "price": 13.71,
-     "regular": 15.27,
+     "price": 13.75,
+     "regular": 15.3,
      "cut": 10,
      "url": "https://itad.link/018dc708-c469-7157-90ca-659fa4f9bd09/?app=bc8ok8"
     },
@@ -6051,7 +6033,7 @@
    "mc": 90,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 98,
-   "ratingCount": 85928,
+   "ratingCount": 85945,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/400/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/header.jpg",
@@ -6076,7 +6058,7 @@
    "mc": 0,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 98,
-   "ratingCount": 85829,
+   "ratingCount": 85841,
    "store": "GreenManGaming",
    "url": "https://itad.link/019ddee8-8735-7176-a0e8-068095bbe067/?app=bc8ok8",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/508440/header.jpg",
@@ -6098,8 +6080,8 @@
     },
     {
      "shop": "GamesPlanet US",
-     "price": 5.43,
-     "regular": 18.64,
+     "price": 5.44,
+     "regular": 18.69,
      "cut": 71,
      "url": "https://itad.link/018d9386-e309-71f2-9cd1-f6d049a3f4db/?app=bc8ok8"
     },
@@ -6119,8 +6101,8 @@
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 5.61,
-     "regular": 19.09,
+     "price": 5.62,
+     "regular": 19.13,
      "cut": 71,
      "url": "https://itad.link/018d9386-e309-71f2-9cd1-f6d049501e4a/?app=bc8ok8"
     },
@@ -6186,7 +6168,7 @@
    "mc": 81,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 98,
-   "ratingCount": 66605,
+   "ratingCount": 66620,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/433340/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/header.jpg",
@@ -6250,8 +6232,8 @@
     },
     {
      "shop": "GamesPlanet US",
-     "price": 4.51,
-     "regular": 18.64,
+     "price": 4.52,
+     "regular": 18.69,
      "cut": 76,
      "url": "https://itad.link/018d9386-cb2b-70fd-aec6-d0b790f3b7bf/?app=bc8ok8"
     },
@@ -6271,22 +6253,22 @@
     },
     {
      "shop": "MacGameStore",
-     "price": 4.65,
-     "regular": 18.64,
+     "price": 4.67,
+     "regular": 18.69,
      "cut": 75,
      "url": "https://itad.link/018d9386-cb2b-70fd-aec6-d0b797fa85f6/?app=bc8ok8"
     },
     {
      "shop": "WinGameStore",
-     "price": 4.65,
-     "regular": 18.64,
+     "price": 4.67,
+     "regular": 18.69,
      "cut": 75,
      "url": "https://itad.link/018d9386-cb2b-70fd-aec6-d0b7973a7fd8/?app=bc8ok8"
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 4.68,
-     "regular": 19.09,
+     "price": 4.69,
+     "regular": 19.13,
      "cut": 75,
      "url": "https://itad.link/018d9386-cb2b-70fd-aec6-d0b792d74772/?app=bc8ok8"
     },
@@ -6330,7 +6312,7 @@
    "mc": 93,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 98,
-   "ratingCount": 62250,
+   "ratingCount": 62251,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/546560/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/header.jpg",
@@ -6355,7 +6337,7 @@
    "mc": 0,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 98,
-   "ratingCount": 55535,
+   "ratingCount": 55534,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/1671210/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1671210/header.jpg",
@@ -6380,7 +6362,7 @@
    "mc": 89,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 98,
-   "ratingCount": 45924,
+   "ratingCount": 45927,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/2231450/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2231450/header.jpg",
@@ -6430,7 +6412,7 @@
    "mc": 0,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 98,
-   "ratingCount": 33601,
+   "ratingCount": 33612,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/420530/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/420530/header.jpg",
@@ -6462,7 +6444,7 @@
    "mc": 79,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 98,
-   "ratingCount": 29457,
+   "ratingCount": 29458,
    "store": "Humble Store",
    "url": "https://itad.link/018d9386-1be0-738e-8182-33c0bc64061f/?app=bc8ok8",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/253230/header.jpg",
@@ -6534,7 +6516,7 @@
    "mc": 77,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 98,
-   "ratingCount": 16373,
+   "ratingCount": 16381,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/1082430/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1082430/header.jpg",
@@ -6563,8 +6545,8 @@
     },
     {
      "shop": "GamesPlanet US",
-     "price": 1.88,
-     "regular": 9.32,
+     "price": 1.89,
+     "regular": 9.34,
      "cut": 80,
      "url": "https://itad.link/018d9386-2f96-70b0-a3ee-68f212b78eae/?app=bc8ok8"
     },
@@ -6598,8 +6580,8 @@
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 2.06,
-     "regular": 10.15,
+     "price": 2.07,
+     "regular": 10.17,
      "cut": 80,
      "url": "https://itad.link/018d9386-2f96-70b0-a3ee-68f211c464a9/?app=bc8ok8"
     },
@@ -6683,7 +6665,7 @@
    "mc": 86,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 98,
-   "ratingCount": 13874,
+   "ratingCount": 13876,
    "store": "GreenManGaming",
    "url": "https://itad.link/018d9386-7983-72c1-af20-5f04cb9593f6/?app=bc8ok8",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931770/header.jpg",
@@ -6732,6 +6714,13 @@
      "url": "https://itad.link/018d9386-7983-72c1-af20-5f04caca869f/?app=bc8ok8"
     },
     {
+     "shop": "Microsoft Store",
+     "price": 9.99,
+     "regular": 19.99,
+     "cut": 50,
+     "url": "https://itad.link/018f91c3-76f4-71c4-9ae1-0a21895c9cc6/?app=bc8ok8"
+    },
+    {
      "shop": "GameBillet",
      "price": 10.99,
      "regular": 19.99,
@@ -6740,8 +6729,8 @@
     },
     {
      "shop": "GamesPlanet US",
-     "price": 16.78,
-     "regular": 18.64,
+     "price": 16.82,
+     "regular": 18.69,
      "cut": 10,
      "url": "https://itad.link/018d9386-7983-72c1-af20-5f04cdb5e9de/?app=bc8ok8"
     },
@@ -6761,8 +6750,8 @@
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 19.32,
-     "regular": 21.47,
+     "price": 19.37,
+     "regular": 21.52,
      "cut": 10,
      "url": "https://itad.link/018d9386-7983-72c1-af20-5f04cbc40662/?app=bc8ok8"
     },
@@ -6786,7 +6775,7 @@
    "mc": 89,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 98,
-   "ratingCount": 12868,
+   "ratingCount": 12871,
    "store": "IndieGala Store",
    "url": "https://itad.link/018d9584-ef5f-723f-8624-d082f5fe9330/?app=bc8ok8",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1533420/header.jpg",
@@ -6822,8 +6811,8 @@
     },
     {
      "shop": "GamesPlanet US",
-     "price": 7.88,
-     "regular": 23.31,
+     "price": 7.9,
+     "regular": 23.36,
      "cut": 66,
      "url": "https://itad.link/018d9386-a109-7197-98f4-2558decc328e/?app=bc8ok8"
     },
@@ -6836,15 +6825,15 @@
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 8.13,
-     "regular": 23.86,
+     "price": 8.15,
+     "regular": 23.91,
      "cut": 66,
      "url": "https://itad.link/018d9386-a109-7197-98f4-2558dccfb476/?app=bc8ok8"
     },
     {
      "shop": "WinGameStore",
-     "price": 8.94,
-     "regular": 23.31,
+     "price": 8.97,
+     "regular": 23.36,
      "cut": 62,
      "url": "https://itad.link/018d9386-a109-7197-98f4-2558e7e60384/?app=bc8ok8"
     },
@@ -6938,18 +6927,18 @@
      "url": "https://itad.link/0193d49a-e12b-73f6-854b-fdd52567e1e0/?app=bc8ok8"
     },
     {
-     "shop": "GamesPlanet US",
-     "price": 4.57,
-     "regular": 18.64,
-     "cut": 75,
-     "url": "https://itad.link/018d9386-f738-7022-aec2-890457839561/?app=bc8ok8"
-    },
-    {
      "shop": "Zapagames",
      "price": 4.57,
      "regular": 19.99,
      "cut": 77,
      "url": "https://itad.link/01a08df7-c75c-73cc-8efe-7f0176d823f7/?app=bc8ok8"
+    },
+    {
+     "shop": "GamesPlanet US",
+     "price": 4.58,
+     "regular": 18.69,
+     "cut": 75,
+     "url": "https://itad.link/018d9386-f738-7022-aec2-890457839561/?app=bc8ok8"
     },
     {
      "shop": "Fanatical",
@@ -6960,8 +6949,8 @@
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 4.76,
-     "regular": 19.09,
+     "price": 4.77,
+     "regular": 19.13,
      "cut": 75,
      "url": "https://itad.link/018d9386-f738-7022-aec2-890456ef8ea9/?app=bc8ok8"
     },
@@ -7044,15 +7033,15 @@
     },
     {
      "shop": "MacGameStore",
-     "price": 18.64,
-     "regular": 18.64,
+     "price": 18.69,
+     "regular": 18.69,
      "cut": 0,
      "url": "https://itad.link/018d9386-f738-7022-aec2-89045217df2f/?app=bc8ok8"
     },
     {
      "shop": "WinGameStore",
-     "price": 18.64,
-     "regular": 18.64,
+     "price": 18.69,
+     "regular": 18.69,
      "cut": 0,
      "url": "https://itad.link/018d9386-f738-7022-aec2-8904527c88be/?app=bc8ok8"
     },
@@ -7097,7 +7086,7 @@
    "mc": 0,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 98,
-   "ratingCount": 11957,
+   "ratingCount": 11956,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/3195790/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3195790/header.jpg",
@@ -7169,7 +7158,7 @@
    "mc": 83,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 98,
-   "ratingCount": 10485,
+   "ratingCount": 10488,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/3373660/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3373660/header.jpg",
@@ -7198,8 +7187,8 @@
     },
     {
      "shop": "GamesPlanet US",
-     "price": 9.32,
-     "regular": 9.32,
+     "price": 9.34,
+     "regular": 9.34,
      "cut": 0,
      "url": "https://itad.link/0195dc1b-b179-728c-8d1e-435e673a9dac/?app=bc8ok8"
     },
@@ -7226,8 +7215,8 @@
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 10.73,
-     "regular": 10.73,
+     "price": 10.75,
+     "regular": 10.75,
      "cut": 0,
      "url": "https://itad.link/0195dc1b-8e93-70af-85f1-bcf66f6bfbab/?app=bc8ok8"
     }
@@ -7283,8 +7272,8 @@
     },
     {
      "shop": "WinGameStore",
-     "price": 4.65,
-     "regular": 4.65,
+     "price": 4.67,
+     "regular": 4.67,
      "cut": 0,
      "url": "https://itad.link/018d9386-a5e9-71df-9446-903126bc6470/?app=bc8ok8"
     },
@@ -7339,7 +7328,7 @@
    "mc": 96,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 96,
-   "ratingCount": 457221,
+   "ratingCount": 457245,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/1086940/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/header.jpg",
@@ -7387,7 +7376,7 @@
     {
      "shop": "GamesPlanet UK",
      "price": 2.38,
-     "regular": 11.92,
+     "regular": 11.95,
      "cut": 80,
      "url": "https://itad.link/018d9386-30f2-7290-b2c6-240aa2562df0/?app=bc8ok8"
     },
@@ -7401,7 +7390,7 @@
     {
      "shop": "GamesPlanet US",
      "price": 3.66,
-     "regular": 18.64,
+     "regular": 18.69,
      "cut": 80,
      "url": "https://itad.link/018d9386-30f2-7290-b2c6-240aa46d68c7/?app=bc8ok8"
     },
@@ -7453,7 +7442,7 @@
    "mc": 95,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 96,
-   "ratingCount": 37587,
+   "ratingCount": 37592,
    "store": "GreenManGaming",
    "url": "https://itad.link/018f9b8b-5a36-703f-a0e1-8ac059243a0c/?app=bc8ok8",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1687950/header.jpg",
@@ -7468,15 +7457,15 @@
     },
     {
      "shop": "GamesPlanet US",
-     "price": 16.03,
-     "regular": 55.95,
+     "price": 16.07,
+     "regular": 56.09,
      "cut": 71,
      "url": "https://itad.link/018d9386-ab6c-72b0-96fc-37ea609b3254/?app=bc8ok8"
     },
     {
      "shop": "WinGameStore",
-     "price": 16.22,
-     "regular": 55.95,
+     "price": 16.26,
+     "regular": 56.09,
      "cut": 71,
      "url": "https://itad.link/018d9386-ab6c-72b0-96fc-37ea61aae399/?app=bc8ok8"
     },
@@ -7489,8 +7478,8 @@
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 17.14,
-     "regular": 59.67,
+     "price": 17.18,
+     "regular": 59.8,
      "cut": 71,
      "url": "https://itad.link/018d9386-ab6c-72b0-96fc-37ea627197c2/?app=bc8ok8"
     },
@@ -7570,7 +7559,7 @@
    "mc": 94,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 96,
-   "ratingCount": 10605,
+   "ratingCount": 10606,
    "store": "GreenManGaming",
    "url": "https://itad.link/019538f9-f545-7275-b0d8-4eaee68a76fe/?app=bc8ok8",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2310/header.jpg",
@@ -7592,15 +7581,15 @@
     },
     {
      "shop": "GamesPlanet US",
-     "price": 3.56,
-     "regular": 9.32,
+     "price": 3.57,
+     "regular": 9.34,
      "cut": 62,
      "url": "https://itad.link/018d9386-b3a2-7096-b749-6a1055c1534f/?app=bc8ok8"
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 3.66,
-     "regular": 9.54,
+     "price": 3.67,
+     "regular": 9.56,
      "cut": 62,
      "url": "https://itad.link/018d9386-b3a2-7096-b749-6a1052ae0085/?app=bc8ok8"
     },
@@ -7655,15 +7644,15 @@
     },
     {
      "shop": "GamesPlanet US",
-     "price": 8.38,
-     "regular": 9.32,
+     "price": 8.4,
+     "regular": 9.34,
      "cut": 10,
      "url": "https://itad.link/018dd311-2821-7299-8b1e-a0cdb1e2bf10/?app=bc8ok8"
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 8.58,
-     "regular": 9.54,
+     "price": 8.6,
+     "regular": 9.56,
      "cut": 10,
      "url": "https://itad.link/018dd311-1784-73e9-bd33-64034b5f4084/?app=bc8ok8"
     },
@@ -7701,7 +7690,7 @@
    "mc": 94,
    "rating": "Very Positive",
    "ratingPct": 94,
-   "ratingCount": 441714,
+   "ratingCount": 441746,
    "store": "Fanatical",
    "url": "https://itad.link/018d9386-5634-71ca-ac17-8fff41b3730d/?app=bc8ok8",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg",
@@ -7723,8 +7712,8 @@
     },
     {
      "shop": "WinGameStore",
-     "price": 34.68,
-     "regular": 55.95,
+     "price": 34.77,
+     "regular": 56.09,
      "cut": 38,
      "url": "https://itad.link/018d9386-5633-7086-a2fa-f903b4787aba/?app=bc8ok8"
     },
@@ -7744,8 +7733,8 @@
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 35.39,
-     "regular": 59.67,
+     "price": 35.47,
+     "regular": 59.8,
      "cut": 41,
      "url": "https://itad.link/018d9386-5633-7086-a2fa-f903b1231da5/?app=bc8ok8"
     },
@@ -7825,7 +7814,7 @@
    "mc": 94,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 96,
-   "ratingCount": 3516,
+   "ratingCount": 3518,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/2179850/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2179850/header.jpg",
@@ -7850,7 +7839,7 @@
    "mc": 94,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 96,
-   "ratingCount": 67219,
+   "ratingCount": 67224,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/1145350/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/header.jpg",
@@ -7904,8 +7893,8 @@
     },
     {
      "shop": "MacGameStore",
-     "price": 3.25,
-     "regular": 9.32,
+     "price": 3.26,
+     "regular": 9.34,
      "cut": 65,
      "url": "https://itad.link/018d9386-d28e-7335-96b0-403ef2c0f701/?app=bc8ok8"
     },
@@ -7946,8 +7935,8 @@
     },
     {
      "shop": "GamesPlanet US",
-     "price": 9.32,
-     "regular": 9.32,
+     "price": 9.34,
+     "regular": 9.34,
      "cut": 0,
      "url": "https://itad.link/018d9386-d290-736a-847a-2b9556995283/?app=bc8ok8"
     },
@@ -7988,8 +7977,8 @@
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 10.15,
-     "regular": 10.15,
+     "price": 10.17,
+     "regular": 10.17,
      "cut": 0,
      "url": "https://itad.link/018d9386-d28f-73b1-a63e-980742a0830f/?app=bc8ok8"
     }
@@ -8038,7 +8027,7 @@
    "mc": 93,
    "rating": "Very Positive",
    "ratingPct": 92,
-   "ratingCount": 333895,
+   "ratingCount": 333971,
    "store": "GreenManGaming",
    "url": "https://itad.link/018d9386-b703-7302-9857-11d2d1d13c48/?app=bc8ok8",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg",
@@ -8060,8 +8049,8 @@
     },
     {
      "shop": "GamesPlanet US",
-     "price": 13.98,
-     "regular": 55.95,
+     "price": 14.01,
+     "regular": 56.09,
      "cut": 75,
      "url": "https://itad.link/018d9386-b703-7302-9857-11d2dc57881b/?app=bc8ok8"
     },
@@ -8123,8 +8112,8 @@
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 17.89,
-     "regular": 71.6,
+     "price": 17.93,
+     "regular": 71.77,
      "cut": 75,
      "url": "https://itad.link/018d9386-b703-7302-9857-11d2dbeb30e8/?app=bc8ok8"
     }
@@ -8182,13 +8171,13 @@
   {
    "id": "1593500",
    "title": "God of War",
-   "price": 16.59,
+   "price": 16.63,
    "orig": 49.99,
    "disc": 67,
    "mc": 93,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 96,
-   "ratingCount": 62050,
+   "ratingCount": 62058,
    "store": "WinGameStore",
    "url": "https://itad.link/018d9386-6c96-73a3-8151-d9e690ecf07b/?app=bc8ok8",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/header.jpg",
@@ -8196,22 +8185,22 @@
    "shops": [
     {
      "shop": "WinGameStore",
-     "price": 16.59,
-     "regular": 46.62,
+     "price": 16.63,
+     "regular": 46.74,
      "cut": 64,
      "url": "https://itad.link/018d9386-6c96-73a3-8151-d9e690ecf07b/?app=bc8ok8"
     },
     {
      "shop": "GamesPlanet US",
-     "price": 17.45,
-     "regular": 46.62,
+     "price": 17.49,
+     "regular": 46.74,
      "cut": 63,
      "url": "https://itad.link/018d9386-6c96-73a3-8151-d9e68913c06f/?app=bc8ok8"
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 17.89,
-     "regular": 47.73,
+     "price": 17.93,
+     "regular": 47.84,
      "cut": 63,
      "url": "https://itad.link/018d9386-6c96-73a3-8151-d9e6872ef7e9/?app=bc8ok8"
     },
@@ -8399,7 +8388,7 @@
     {
      "shop": "GamesPlanet US",
      "price": 2.25,
-     "regular": 9.32,
+     "regular": 9.34,
      "cut": 76,
      "url": "https://itad.link/018d9386-cff7-71a7-ade3-c64038ee2bec/?app=bc8ok8"
     },
@@ -8418,18 +8407,18 @@
      "url": "https://itad.link/018d9386-cff7-71a7-ade3-c6403397a1ed/?app=bc8ok8"
     },
     {
-     "shop": "GamesPlanet UK",
-     "price": 2.48,
-     "regular": 10.25,
-     "cut": 76,
-     "url": "https://itad.link/018d9386-cff7-71a7-ade3-c640330e4a9c/?app=bc8ok8"
-    },
-    {
      "shop": "Steam",
      "price": 2.49,
      "regular": 9.99,
      "cut": 75,
      "url": "https://itad.link/018d9386-e2f7-7087-a2f2-cef0a95a48b5/?app=bc8ok8"
+    },
+    {
+     "shop": "GamesPlanet UK",
+     "price": 2.49,
+     "regular": 10.28,
+     "cut": 76,
+     "url": "https://itad.link/018d9386-cff7-71a7-ade3-c640330e4a9c/?app=bc8ok8"
     },
     {
      "shop": "Humble Store",
@@ -8451,7 +8440,7 @@
    "mc": 92,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 96,
-   "ratingCount": 154671,
+   "ratingCount": 154668,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/391540/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391540/header.jpg",
@@ -8519,8 +8508,8 @@
     },
     {
      "shop": "WinGameStore",
-     "price": 8.85,
-     "regular": 18.64,
+     "price": 8.87,
+     "regular": 18.69,
      "cut": 53,
      "url": "https://itad.link/018d9386-a519-7087-b979-a3f905cc8eb3/?app=bc8ok8"
     },
@@ -8596,8 +8585,8 @@
     },
     {
      "shop": "GamesPlanet US",
-     "price": 16.78,
-     "regular": 18.64,
+     "price": 16.82,
+     "regular": 18.69,
      "cut": 10,
      "url": "https://itad.link/018d9386-a519-7087-b979-a3f9022d625b/?app=bc8ok8"
     },
@@ -8610,8 +8599,8 @@
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 17.18,
-     "regular": 19.09,
+     "price": 17.21,
+     "regular": 19.13,
      "cut": 10,
      "url": "https://itad.link/018d9386-a519-7087-b979-a3f90134cdaa/?app=bc8ok8"
     },
@@ -8649,7 +8638,7 @@
    "mc": 92,
    "rating": "Very Positive",
    "ratingPct": 83,
-   "ratingCount": 21528,
+   "ratingCount": 21531,
    "store": "Zapagames",
    "url": "https://itad.link/01a08df7-cc56-7289-b9f0-698dd8ca8670/?app=bc8ok8",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/header.jpg",
@@ -8664,8 +8653,8 @@
     },
     {
      "shop": "WinGameStore",
-     "price": 17.24,
-     "regular": 37.3,
+     "price": 17.29,
+     "regular": 37.39,
      "cut": 54,
      "url": "https://itad.link/018d9386-d550-72b1-872a-5f4db5715721/?app=bc8ok8"
     },
@@ -8755,8 +8744,8 @@
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 37.59,
-     "regular": 41.76,
+     "price": 37.67,
+     "regular": 41.86,
      "cut": 10,
      "url": "https://itad.link/018d9386-d550-72b1-872a-5f4da9172ba2/?app=bc8ok8"
     },
@@ -8787,7 +8776,7 @@
    "mc": 92,
    "rating": "Very Positive",
    "ratingPct": 92,
-   "ratingCount": 14636,
+   "ratingCount": 14638,
    "store": "Microsoft Store",
    "url": "https://itad.link/01928c2c-297d-7036-8cfe-bd9828bd87eb/?app=bc8ok8",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2679460/header.jpg",
@@ -8802,15 +8791,15 @@
     },
     {
      "shop": "GamesPlanet US",
-     "price": 27.97,
-     "regular": 37.3,
+     "price": 28.04,
+     "regular": 37.39,
      "cut": 25,
      "url": "https://itad.link/018ff4fc-8d6b-726a-86c5-1d280f6bb356/?app=bc8ok8"
     },
     {
      "shop": "WinGameStore",
-     "price": 27.97,
-     "regular": 37.3,
+     "price": 28.04,
+     "regular": 37.39,
      "cut": 25,
      "url": "https://itad.link/018ff9a2-d6c3-718d-9cc4-eb6b5dbaac9c/?app=bc8ok8"
     },
@@ -8844,8 +8833,8 @@
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 31.76,
-     "regular": 41.76,
+     "price": 31.83,
+     "regular": 41.86,
      "cut": 24,
      "url": "https://itad.link/018ff4fc-71ad-729d-981f-8b4fdb01142d/?app=bc8ok8"
     },
@@ -8897,7 +8886,7 @@
    "mc": 92,
    "rating": "Very Positive",
    "ratingPct": 85,
-   "ratingCount": 15463,
+   "ratingCount": 15464,
    "store": "Zapagames",
    "url": "https://itad.link/01a08df7-d9b2-71bb-b0af-cd9e0612a61d/?app=bc8ok8",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1569580/header.jpg",
@@ -8919,8 +8908,8 @@
     },
     {
      "shop": "GamesPlanet US",
-     "price": 12.6,
-     "regular": 27.97,
+     "price": 12.63,
+     "regular": 28.04,
      "cut": 55,
      "url": "https://itad.link/01962021-0e48-727c-a562-0e465398066c/?app=bc8ok8"
     },
@@ -8947,15 +8936,15 @@
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 13.49,
-     "regular": 29.83,
+     "price": 13.52,
+     "regular": 29.9,
      "cut": 55,
      "url": "https://itad.link/01962020-d062-7203-910e-844ad007ec28/?app=bc8ok8"
     },
     {
      "shop": "WinGameStore",
-     "price": 13.98,
-     "regular": 27.97,
+     "price": 14.01,
+     "regular": 28.04,
      "cut": 50,
      "url": "https://itad.link/0196210e-6c55-724f-a1c1-8c95f55ac188/?app=bc8ok8"
     },
@@ -9021,7 +9010,7 @@
    "mc": 92,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 96,
-   "ratingCount": 59879,
+   "ratingCount": 59890,
    "store": "Zapagames",
    "url": "https://itad.link/01a08df7-dfab-721b-b5a9-0c4308cfa8a1/?app=bc8ok8",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/header.jpg",
@@ -9036,8 +9025,8 @@
     },
     {
      "shop": "WinGameStore",
-     "price": 33.66,
-     "regular": 65.27,
+     "price": 33.74,
+     "regular": 65.43,
      "cut": 48,
      "url": "https://itad.link/019a3648-0c18-70f5-ac30-5a3bdf2b0f70/?app=bc8ok8"
     },
@@ -9141,8 +9130,8 @@
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 48.33,
-     "regular": 53.7,
+     "price": 48.44,
+     "regular": 53.82,
      "cut": 10,
      "url": "https://itad.link/019a34b4-b3f2-724a-a0ff-e329d41aadb7/?app=bc8ok8"
     },
@@ -9166,7 +9155,7 @@
    "mc": 92,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 98,
-   "ratingCount": 1150,
+   "ratingCount": 1152,
    "store": "Steam",
    "url": "https://store.steampowered.com/app/4225980/",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4225980/header.jpg",
@@ -9224,7 +9213,7 @@
    "mc": 91,
    "rating": "Very Positive",
    "ratingPct": 80,
-   "ratingCount": 9944,
+   "ratingCount": 9943,
    "store": "GreenManGaming",
    "url": "https://itad.link/019518e1-081e-72f1-b1c1-6a23268f5f1c/?app=bc8ok8",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22300/header.jpg",
@@ -9287,7 +9276,7 @@
     {
      "shop": "GamesPlanet US",
      "price": 2.25,
-     "regular": 9.32,
+     "regular": 9.34,
      "cut": 76,
      "url": "https://itad.link/018d9386-cff6-7102-9205-986334a22956/?app=bc8ok8"
     },
@@ -9335,8 +9324,8 @@
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 2.59,
-     "regular": 10.73,
+     "price": 2.6,
+     "regular": 10.75,
      "cut": 76,
      "url": "https://itad.link/018d9386-cff6-7102-9205-9863312758db/?app=bc8ok8"
     }
@@ -9375,8 +9364,8 @@
     },
     {
      "shop": "WinGameStore",
-     "price": 2.6,
-     "regular": 9.32,
+     "price": 2.61,
+     "regular": 9.34,
      "cut": 72,
      "url": "https://itad.link/01a0c58a-f71d-730c-b727-12c771a9cecd/?app=bc8ok8"
     },
@@ -9417,8 +9406,8 @@
     },
     {
      "shop": "GamesPlanet US",
-     "price": 8.38,
-     "regular": 9.32,
+     "price": 8.4,
+     "regular": 9.34,
      "cut": 10,
      "url": "https://itad.link/018d9386-8e42-7312-b05b-900de8104af1/?app=bc8ok8"
     },
@@ -9438,8 +9427,8 @@
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 9.12,
-     "regular": 10.13,
+     "price": 9.14,
+     "regular": 10.16,
      "cut": 10,
      "url": "https://itad.link/018d9386-8e42-7312-b05b-900de5c1f442/?app=bc8ok8"
     },
@@ -9470,7 +9459,7 @@
    "mc": 91,
    "rating": "Overwhelmingly Positive",
    "ratingPct": 97,
-   "ratingCount": 40418,
+   "ratingCount": 40424,
    "store": "GreenManGaming",
    "url": "https://itad.link/01951953-6a36-7029-9c21-6b9dd4c04574/?app=bc8ok8",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/205100/header.jpg",
@@ -9493,14 +9482,14 @@
     {
      "shop": "GamesPlanet US",
      "price": 2.25,
-     "regular": 9.32,
+     "regular": 9.34,
      "cut": 76,
      "url": "https://itad.link/018d9386-4e62-7147-ac27-0470aab96354/?app=bc8ok8"
     },
     {
      "shop": "GamesPlanet UK",
      "price": 2.32,
-     "regular": 9.54,
+     "regular": 9.56,
      "cut": 76,
      "url": "https://itad.link/018d9386-4e62-7147-ac27-0470a77fa404/?app=bc8ok8"
     },
@@ -9608,29 +9597,981 @@
    "slug": "caves-of-qud-333640"
   },
   {
-   "id": "1228600",
-   "title": "Blankspace",
-   "price": 2.99,
+   "id": "539270",
+   "title": "Mahjong",
+   "price": 0.99,
    "orig": 9.99,
-   "disc": 70,
+   "disc": 90,
    "mc": 0,
-   "rating": "Very Positive",
-   "ratingPct": 92,
-   "ratingCount": 69,
+   "rating": "Mostly Positive",
+   "ratingPct": 73,
+   "ratingCount": 30,
    "store": "Steam",
-   "url": "https://store.steampowered.com/app/1228600/",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1228600/header.jpg",
+   "url": "https://store.steampowered.com/app/539270/",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/539270/header.jpg",
+   "low": 0.79,
+   "shops": [
+    {
+     "shop": "Steam",
+     "price": 0.99,
+     "regular": 9.99,
+     "cut": 90,
+     "url": "https://itad.link/018d9386-9207-73cf-9217-0c15d17a92fc/?app=bc8ok8"
+    }
+   ],
+   "slug": "mahjong-539270"
+  },
+  {
+   "id": "1717580",
+   "title": "Remorse",
+   "price": 0.99,
+   "orig": 1.99,
+   "disc": 50,
+   "mc": 0,
+   "rating": "Positive",
+   "ratingPct": 80,
+   "ratingCount": 26,
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/1717580/",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1717580/header.jpg",
+   "low": 0.55,
+   "shops": [
+    {
+     "shop": "Steam",
+     "price": 0.99,
+     "regular": 1.99,
+     "cut": 50,
+     "url": "https://itad.link/0193874c-0208-7250-a6f0-2ab5304fa605/?app=bc8ok8"
+    }
+   ],
+   "slug": "remorse-1717580"
+  },
+  {
+   "id": "2669820",
+   "title": "Box Room",
+   "price": 2.06,
+   "orig": 5.89,
+   "disc": 65,
+   "mc": 0,
+   "rating": "Positive",
+   "ratingPct": 100,
+   "ratingCount": 25,
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/2669820/",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2669820/header.jpg",
+   "low": 2.06,
+   "shops": [
+    {
+     "shop": "Steam",
+     "price": 2.06,
+     "regular": 5.89,
+     "cut": 65,
+     "url": "https://itad.link/018f1dc6-3ce7-71cb-b6cc-d6056d10c806/?app=bc8ok8"
+    }
+   ],
+   "slug": "box-room-2669820"
+  },
+  {
+   "id": "1525060",
+   "title": "UNPLUGGED",
+   "price": 0.74,
+   "orig": 4.99,
+   "disc": 85,
+   "mc": 0,
+   "rating": "Mixed",
+   "ratingPct": 64,
+   "ratingCount": 75,
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/1525060/",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1525060/header.jpg",
+   "low": 0.59,
+   "shops": [
+    {
+     "shop": "Steam",
+     "price": 0.74,
+     "regular": 4.99,
+     "cut": 85,
+     "url": "https://itad.link/018d9386-ec18-70bd-8482-78c5d601a654/?app=bc8ok8"
+    },
+    {
+     "shop": "Humble Store",
+     "price": 5.99,
+     "regular": 5.99,
+     "cut": 0,
+     "url": "https://itad.link/018d9386-ec18-70bd-8482-78c5e6cd7d31/?app=bc8ok8"
+    }
+   ],
+   "slug": "unplugged-1525060"
+  },
+  {
+   "id": "3183800",
+   "title": "Math in Space",
+   "price": 0.79,
+   "orig": 4.99,
+   "disc": 84,
+   "mc": 0,
+   "rating": null,
+   "ratingPct": 0,
+   "ratingCount": 0,
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/3183800/",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3183800/header.jpg",
+   "low": 0.79,
+   "shops": [
+    {
+     "shop": "Steam",
+     "price": 0.79,
+     "regular": 4.99,
+     "cut": 84,
+     "url": "https://itad.link/0191dbf7-ac59-7122-8833-f3dcd8f5e404/?app=bc8ok8"
+    }
+   ],
+   "slug": "math-in-space-3183800"
+  },
+  {
+   "id": "468570",
+   "title": "De-Void",
+   "price": 1.11,
+   "orig": 7.99,
+   "disc": 86,
+   "mc": 0,
+   "rating": "Positive",
+   "ratingPct": 90,
+   "ratingCount": 22,
+   "store": "WinGameStore",
+   "url": "https://itad.link/018d9386-4d19-73b5-a6b6-d5717bfd6431/?app=bc8ok8",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/468570/header.jpg",
+   "low": 0.5,
+   "shops": [
+    {
+     "shop": "WinGameStore",
+     "price": 1.11,
+     "regular": 7.47,
+     "cut": 85,
+     "url": "https://itad.link/018d9386-4d19-73b5-a6b6-d5717bfd6431/?app=bc8ok8"
+    },
+    {
+     "shop": "Steam",
+     "price": 1.99,
+     "regular": 7.99,
+     "cut": 75,
+     "url": "https://itad.link/018d9386-4d19-73b5-a6b6-d5717ed6e25e/?app=bc8ok8"
+    },
+    {
+     "shop": "IndieGala Store",
+     "price": 7.99,
+     "regular": 7.99,
+     "cut": 0,
+     "url": "https://itad.link/018d9386-4d19-73b5-a6b6-d571764eec71/?app=bc8ok8"
+    }
+   ],
+   "steamPrice": 1.99,
+   "slug": "de-void-468570"
+  },
+  {
+   "id": "1874220",
+   "title": "GO",
+   "price": 0.54,
+   "orig": 1.09,
+   "disc": 50,
+   "mc": 0,
+   "rating": "Mixed",
+   "ratingPct": 66,
+   "ratingCount": 27,
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/1874220/",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1874220/header.jpg",
+   "low": 0.39,
+   "shops": [
+    {
+     "shop": "Steam",
+     "price": 0.54,
+     "regular": 1.09,
+     "cut": 50,
+     "url": "https://itad.link/018d9386-6bea-7146-8952-eb19d345e36d/?app=bc8ok8"
+    }
+   ],
+   "slug": "go-1874220"
+  },
+  {
+   "id": "314590",
+   "title": "room13",
+   "price": 3.19,
+   "orig": 7.99,
+   "disc": 60,
+   "mc": 0,
+   "rating": "Positive",
+   "ratingPct": 87,
+   "ratingCount": 32,
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/314590/",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/314590/header.jpg",
+   "low": 1.59,
+   "shops": [
+    {
+     "shop": "Steam",
+     "price": 3.19,
+     "regular": 7.99,
+     "cut": 60,
+     "url": "https://itad.link/018d9386-bd6b-70a9-8721-5ba871c59b73/?app=bc8ok8"
+    }
+   ],
+   "slug": "room13-314590"
+  },
+  {
+   "id": "535000",
+   "title": "EXIT",
+   "price": 2.64,
+   "orig": 7.79,
+   "disc": 66,
+   "mc": 0,
+   "rating": "Positive",
+   "ratingPct": 88,
+   "ratingCount": 43,
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/535000/",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/535000/header.jpg",
+   "low": 0.39,
+   "shops": [
+    {
+     "shop": "Steam",
+     "price": 2.64,
+     "regular": 7.79,
+     "cut": 66,
+     "url": "https://itad.link/018d9386-5ce6-70ce-b4db-bfb2098a3f45/?app=bc8ok8"
+    }
+   ],
+   "slug": "exit-535000"
+  },
+  {
+   "id": "3505700",
+   "title": "Lobotomy",
+   "price": 4.15,
+   "orig": 5.19,
+   "disc": 20,
+   "mc": 0,
+   "rating": "Positive",
+   "ratingPct": 100,
+   "ratingCount": 36,
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/3505700/",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3505700/header.jpg",
+   "slug": "lobotomy-3505700"
+  },
+  {
+   "id": "539300",
+   "title": "Solitaire",
+   "price": 0.99,
+   "orig": 9.99,
+   "disc": 90,
+   "mc": 0,
+   "rating": "Mixed",
+   "ratingPct": 44,
+   "ratingCount": 223,
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/539300/",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/539300/header.jpg",
+   "low": 0.99,
+   "shops": [
+    {
+     "shop": "Steam",
+     "price": 0.99,
+     "regular": 9.99,
+     "cut": 90,
+     "url": "https://itad.link/018d9386-cc19-70ef-924d-d384f6b54fe0/?app=bc8ok8"
+    }
+   ],
+   "slug": "solitaire-539300"
+  },
+  {
+   "id": "1923450",
+   "title": "Building destruction",
+   "price": 10.0,
+   "orig": 20.0,
+   "disc": 50,
+   "mc": 0,
+   "rating": "Mostly Positive",
+   "ratingPct": 73,
+   "ratingCount": 126,
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/1923450/",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1923450/header.jpg",
    "low": 1.79,
    "shops": [
     {
      "shop": "Steam",
-     "price": 2.99,
-     "regular": 9.99,
-     "cut": 70,
-     "url": "https://itad.link/018d9386-320d-713c-bedd-73acf609cedb/?app=bc8ok8"
+     "price": 10,
+     "regular": 20,
+     "cut": 50,
+     "url": "https://itad.link/018d9386-37c4-71db-8b65-9acfe0f76696/?app=bc8ok8"
     }
    ],
-   "slug": "blankspace-1228600"
+   "slug": "building-destruction-1923450"
+  },
+  {
+   "id": "2601110",
+   "title": "CheckOut",
+   "price": 2.99,
+   "orig": 4.99,
+   "disc": 40,
+   "mc": 0,
+   "rating": "Positive",
+   "ratingPct": 88,
+   "ratingCount": 45,
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/2601110/",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2601110/header.jpg",
+   "slug": "checkout-2601110"
+  },
+  {
+   "id": "1012530",
+   "title": "Soccering",
+   "price": 0.56,
+   "orig": 2.09,
+   "disc": 73,
+   "mc": 0,
+   "rating": "Positive",
+   "ratingPct": 85,
+   "ratingCount": 35,
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/1012530/",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1012530/header.jpg",
+   "low": 0.23,
+   "shops": [
+    {
+     "shop": "Steam",
+     "price": 0.56,
+     "regular": 2.09,
+     "cut": 73,
+     "url": "https://itad.link/018d9386-cc0a-71c7-adc8-5744b41c51d2/?app=bc8ok8"
+    }
+   ],
+   "slug": "soccering-1012530"
+  },
+  {
+   "id": "845380",
+   "title": "Instinct",
+   "price": 0.91,
+   "orig": 4.59,
+   "disc": 80,
+   "mc": 0,
+   "rating": "Mixed",
+   "ratingPct": 69,
+   "ratingCount": 134,
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/845380/",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/845380/header.jpg",
+   "low": 0.91,
+   "shops": [
+    {
+     "shop": "Steam",
+     "price": 0.91,
+     "regular": 4.59,
+     "cut": 80,
+     "url": "https://itad.link/018d9386-7f7c-7169-b42e-eb44e8b60afd/?app=bc8ok8"
+    }
+   ],
+   "slug": "instinct-845380"
+  },
+  {
+   "id": "1451970",
+   "title": "SATORI",
+   "price": 1.64,
+   "orig": 6.59,
+   "disc": 75,
+   "mc": 0,
+   "rating": "Mostly Positive",
+   "ratingPct": 75,
+   "ratingCount": 45,
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/1451970/",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1451970/header.jpg",
+   "low": 1.31,
+   "shops": [
+    {
+     "shop": "Steam",
+     "price": 1.64,
+     "regular": 6.59,
+     "cut": 75,
+     "url": "https://itad.link/018d9386-c0e0-709c-b62e-b597e0ac0c92/?app=bc8ok8"
+    },
+    {
+     "shop": "Humble Store",
+     "price": 6.59,
+     "regular": 6.59,
+     "cut": 0,
+     "url": "https://itad.link/018d9386-c0e0-709c-b62e-b597e0eb2a2d/?app=bc8ok8"
+    }
+   ],
+   "slug": "satori-1451970"
+  },
+  {
+   "id": "3506430",
+   "title": "PEAK",
+   "price": 0.99,
+   "orig": 1.99,
+   "disc": 50,
+   "mc": 82,
+   "rating": "Positive",
+   "ratingPct": 93,
+   "ratingCount": 43,
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/3506430/",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3506430/header.jpg",
+   "low": 0.99,
+   "shops": [
+    {
+     "shop": "Steam",
+     "price": 0.99,
+     "regular": 1.99,
+     "cut": 50,
+     "url": "https://itad.link/0195528d-e7fa-731b-9d9d-cb3851288b64/?app=bc8ok8"
+    }
+   ],
+   "slug": "peak-3506430"
+  },
+  {
+   "id": "1730930",
+   "title": "Backrooms Exploration",
+   "price": 3.11,
+   "orig": 7.79,
+   "disc": 60,
+   "mc": 0,
+   "rating": "Mostly Positive",
+   "ratingPct": 73,
+   "ratingCount": 106,
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/1730930/",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1730930/header.jpg",
+   "low": 0.77,
+   "shops": [
+    {
+     "shop": "Steam",
+     "price": 3.11,
+     "regular": 7.79,
+     "cut": 60,
+     "url": "https://itad.link/018d9386-2c9b-71ca-82c8-a81c1e351ce0/?app=bc8ok8"
+    }
+   ],
+   "slug": "backrooms-exploration-1730930"
+  },
+  {
+   "id": "753230",
+   "title": "STAY",
+   "price": 2.39,
+   "orig": 11.99,
+   "disc": 80,
+   "mc": 0,
+   "rating": "Positive",
+   "ratingPct": 90,
+   "ratingCount": 20,
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/753230/",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753230/header.jpg",
+   "low": 0.87,
+   "shops": [
+    {
+     "shop": "Steam",
+     "price": 2.39,
+     "regular": 11.99,
+     "cut": 80,
+     "url": "https://itad.link/018d9386-d396-72b6-b694-3ab13ea606cb/?app=bc8ok8"
+    }
+   ],
+   "slug": "stay-753230"
+  },
+  {
+   "id": "1034370",
+   "title": "Iron Heart",
+   "price": 3.69,
+   "orig": 14.79,
+   "disc": 75,
+   "mc": 0,
+   "rating": "Positive",
+   "ratingPct": 88,
+   "ratingCount": 44,
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/1034370/",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1034370/header.jpg",
+   "low": 0.39,
+   "shops": [
+    {
+     "shop": "Steam",
+     "price": 3.69,
+     "regular": 14.79,
+     "cut": 75,
+     "url": "https://itad.link/018d9386-81c0-72fe-8832-88837b7c580c/?app=bc8ok8"
+    },
+    {
+     "shop": "MacGameStore",
+     "price": 4.67,
+     "regular": 4.67,
+     "cut": 0,
+     "url": "https://itad.link/018d9386-81c0-72fe-8832-888377e7337d/?app=bc8ok8"
+    },
+    {
+     "shop": "WinGameStore",
+     "price": 4.67,
+     "regular": 4.67,
+     "cut": 0,
+     "url": "https://itad.link/018d9386-81c0-72fe-8832-88837868403f/?app=bc8ok8"
+    }
+   ],
+   "slug": "iron-heart-1034370"
+  },
+  {
+   "id": "974870",
+   "title": "FIREWORK",
+   "price": 1.99,
+   "orig": 4.99,
+   "disc": 60,
+   "mc": 0,
+   "rating": "Positive",
+   "ratingPct": 94,
+   "ratingCount": 34,
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/974870/",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/974870/header.jpg",
+   "low": 0.99,
+   "shops": [
+    {
+     "shop": "Steam",
+     "price": 1.99,
+     "regular": 4.99,
+     "cut": 60,
+     "url": "https://itad.link/018d9386-63f0-713f-9cb9-807f22b2bcbb/?app=bc8ok8"
+    }
+   ],
+   "slug": "firework-974870"
+  },
+  {
+   "id": "1469370",
+   "title": "Lighthouse Keeper",
+   "price": 0.74,
+   "orig": 1.49,
+   "disc": 50,
+   "mc": 0,
+   "rating": "Mostly Positive",
+   "ratingPct": 76,
+   "ratingCount": 420,
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/1469370/",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1469370/header.jpg",
+   "low": 0.49,
+   "shops": [
+    {
+     "shop": "Steam",
+     "price": 0.74,
+     "regular": 1.49,
+     "cut": 50,
+     "url": "https://itad.link/018d9386-8d15-7316-9d2e-9437125993b4/?app=bc8ok8"
+    }
+   ],
+   "slug": "lighthouse-keeper-1469370"
+  },
+  {
+   "id": "1416760",
+   "title": "B.ARK",
+   "price": 4.91,
+   "orig": 8.19,
+   "disc": 40,
+   "mc": 0,
+   "rating": "Positive",
+   "ratingPct": 82,
+   "ratingCount": 41,
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/1416760/",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1416760/header.jpg",
+   "low": 1.63,
+   "shops": [
+    {
+     "shop": "Steam",
+     "price": 4.91,
+     "regular": 8.19,
+     "cut": 40,
+     "url": "https://itad.link/018d9386-2d8d-71ff-9546-d4845f38b8e2/?app=bc8ok8"
+    },
+    {
+     "shop": "Humble Store",
+     "price": 8.19,
+     "regular": 8.19,
+     "cut": 0,
+     "url": "https://itad.link/01a0683c-479b-73a0-b8ea-164c5aed86ee/?app=bc8ok8"
+    }
+   ],
+   "slug": "b-ark-1416760"
+  },
+  {
+   "id": "2195530",
+   "title": "Theocracy",
+   "price": 1.79,
+   "orig": 2.99,
+   "disc": 40,
+   "mc": 0,
+   "rating": "Positive",
+   "ratingPct": 90,
+   "ratingCount": 31,
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/2195530/",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2195530/header.jpg",
+   "low": 1.79,
+   "shops": [
+    {
+     "shop": "Steam",
+     "price": 1.79,
+     "regular": 2.99,
+     "cut": 40,
+     "url": "https://itad.link/018d9386-dd23-730f-a526-83293c260067/?app=bc8ok8"
+    }
+   ],
+   "slug": "theocracy-2195530"
+  },
+  {
+   "id": "464400",
+   "title": "Bounce",
+   "price": 3.74,
+   "orig": 14.99,
+   "disc": 75,
+   "mc": 0,
+   "rating": "Positive",
+   "ratingPct": 90,
+   "ratingCount": 32,
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/464400/",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/464400/header.jpg",
+   "low": 3.74,
+   "shops": [
+    {
+     "shop": "Steam",
+     "price": 3.74,
+     "regular": 14.99,
+     "cut": 75,
+     "url": "https://itad.link/018d9386-35aa-73f8-a679-d4b6e2b57a7b/?app=bc8ok8"
+    },
+    {
+     "shop": "Fanatical",
+     "price": 14.99,
+     "regular": 14.99,
+     "cut": 0,
+     "url": "https://itad.link/018d9386-35a9-731a-9b99-5f83aa4344a0/?app=bc8ok8"
+    },
+    {
+     "shop": "IndieGala Store",
+     "price": 14.99,
+     "regular": 14.99,
+     "cut": 0,
+     "url": "https://itad.link/018d9386-35aa-73f8-a679-d4b6de4ff556/?app=bc8ok8"
+    }
+   ],
+   "slug": "bounce-464400"
+  },
+  {
+   "id": "3380320",
+   "title": "Minesweeper",
+   "price": 1.57,
+   "orig": 3.15,
+   "disc": 50,
+   "mc": 0,
+   "rating": "Positive",
+   "ratingPct": 97,
+   "ratingCount": 41,
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/3380320/",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3380320/header.jpg",
+   "low": 1.49,
+   "shops": [
+    {
+     "shop": "Steam",
+     "price": 1.57,
+     "regular": 3.15,
+     "cut": 50,
+     "url": "https://itad.link/0193f717-706c-724a-861c-5e03b34a5b1b/?app=bc8ok8"
+    }
+   ],
+   "slug": "minesweeper-3380320"
+  },
+  {
+   "id": "503680",
+   "title": "The Seeker",
+   "price": 0.74,
+   "orig": 4.99,
+   "disc": 85,
+   "mc": 0,
+   "rating": "Very Positive",
+   "ratingPct": 85,
+   "ratingCount": 71,
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/503680/",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/503680/header.jpg",
+   "low": 0.31,
+   "shops": [
+    {
+     "shop": "Steam",
+     "price": 0.74,
+     "regular": 4.99,
+     "cut": 85,
+     "url": "https://itad.link/018d9386-c351-72f0-973c-828ad509a250/?app=bc8ok8"
+    }
+   ],
+   "slug": "the-seeker-503680"
+  },
+  {
+   "id": "2073490",
+   "title": "To the stars",
+   "price": 3.62,
+   "orig": 14.99,
+   "disc": 76,
+   "mc": 0,
+   "rating": "Positive",
+   "ratingPct": 86,
+   "ratingCount": 46,
+   "store": "GamesPlanet US",
+   "url": "https://itad.link/01921f8f-23aa-70f8-9ce7-b3b8d8400a04/?app=bc8ok8",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073490/header.jpg",
+   "low": 2.99,
+   "shops": [
+    {
+     "shop": "GamesPlanet US",
+     "price": 3.62,
+     "regular": 14.01,
+     "cut": 74,
+     "url": "https://itad.link/01921f8f-23aa-70f8-9ce7-b3b8d8400a04/?app=bc8ok8"
+    },
+    {
+     "shop": "Steam",
+     "price": 3.74,
+     "regular": 14.99,
+     "cut": 75,
+     "url": "https://itad.link/01914e06-61d2-7134-9e37-3473b81f7cb5/?app=bc8ok8"
+    },
+    {
+     "shop": "GamesPlanet DE",
+     "price": 3.87,
+     "regular": 14.99,
+     "cut": 74,
+     "url": "https://itad.link/01921f8f-170a-7225-b3e1-623c525ab363/?app=bc8ok8"
+    },
+    {
+     "shop": "GamesPlanet FR",
+     "price": 3.87,
+     "regular": 14.99,
+     "cut": 74,
+     "url": "https://itad.link/01921f8f-0905-71c0-b2a9-fac3c452296f/?app=bc8ok8"
+    },
+    {
+     "shop": "Playsum",
+     "price": 4,
+     "regular": 14.99,
+     "cut": 73,
+     "url": "https://itad.link/01a2b48d-03bf-714d-b4e9-f4aaec651660/?app=bc8ok8"
+    },
+    {
+     "shop": "GamesPlanet UK",
+     "price": 4.02,
+     "regular": 15.54,
+     "cut": 74,
+     "url": "https://itad.link/01921f8e-fbcf-732c-be85-6458c9b7149d/?app=bc8ok8"
+    },
+    {
+     "shop": "Dreamgame",
+     "price": 4.5,
+     "regular": 14.99,
+     "cut": 70,
+     "url": "https://itad.link/01922380-2372-7105-8107-b61a7cd2caab/?app=bc8ok8"
+    },
+    {
+     "shop": "Humble Store",
+     "price": 4.5,
+     "regular": 14.99,
+     "cut": 70,
+     "url": "https://itad.link/01920aa9-70a7-7353-a773-087a91650e3d/?app=bc8ok8"
+    },
+    {
+     "shop": "GamersGate",
+     "price": 4.5,
+     "regular": 14.99,
+     "cut": 70,
+     "url": "https://itad.link/019220d9-6a24-70e3-ac26-556948ec75e1/?app=bc8ok8"
+    },
+    {
+     "shop": "Epic Game Store",
+     "price": 14.99,
+     "regular": 14.99,
+     "cut": 0,
+     "url": "https://itad.link/0190269c-0913-7144-b3c7-c2cc9a6f5fd4/?app=bc8ok8"
+    },
+    {
+     "shop": "GOG",
+     "price": 14.99,
+     "regular": 14.99,
+     "cut": 0,
+     "url": "https://itad.link/018d9386-e308-7054-a23e-0d495d91d63a/?app=bc8ok8"
+    },
+    {
+     "shop": "IndieGala Store",
+     "price": 14.99,
+     "regular": 14.99,
+     "cut": 0,
+     "url": "https://itad.link/0192240e-7348-7370-8e97-5bca7b835f2b/?app=bc8ok8"
+    },
+    {
+     "shop": "PlayerLand",
+     "price": 14.99,
+     "regular": 14.99,
+     "cut": 0,
+     "url": "https://itad.link/01a06798-3662-7162-8d62-af8a97dcd1c8/?app=bc8ok8"
+    }
+   ],
+   "steamPrice": 3.74,
+   "slug": "to-the-stars-2073490"
+  },
+  {
+   "id": "512180",
+   "title": "Nightshade",
+   "price": 15.99,
+   "orig": 31.99,
+   "disc": 50,
+   "mc": 0,
+   "rating": "Positive",
+   "ratingPct": 100,
+   "ratingCount": 23,
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/512180/",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/512180/header.jpg",
+   "low": 12.8,
+   "shops": [
+    {
+     "shop": "Steam",
+     "price": 15.99,
+     "regular": 31.99,
+     "cut": 50,
+     "url": "https://itad.link/018d9386-a2a4-70fe-a692-7714d2e0651e/?app=bc8ok8"
+    },
+    {
+     "shop": "WinGameStore",
+     "price": 23.36,
+     "regular": 32.71,
+     "cut": 29,
+     "url": "https://itad.link/01930cb8-d829-7092-a830-47e1b8794e0d/?app=bc8ok8"
+    },
+    {
+     "shop": "Fanatical",
+     "price": 27.18,
+     "regular": 31.98,
+     "cut": 15,
+     "url": "https://itad.link/01925220-c3ea-726f-b608-53f023b22c19/?app=bc8ok8"
+    },
+    {
+     "shop": "GamesPlanet UK",
+     "price": 28.23,
+     "regular": 31.37,
+     "cut": 10,
+     "url": "https://itad.link/0192576c-1960-72b7-b264-9c5e74e75191/?app=bc8ok8"
+    },
+    {
+     "shop": "Gamer Thor",
+     "price": 28.74,
+     "regular": 31.99,
+     "cut": 10,
+     "url": "https://itad.link/01a26582-e75f-716b-b404-68e3220445d3/?app=bc8ok8"
+    },
+    {
+     "shop": "GamesPlanet FR",
+     "price": 28.78,
+     "regular": 31.98,
+     "cut": 10,
+     "url": "https://itad.link/0192576c-2617-7000-b690-e9b458e71479/?app=bc8ok8"
+    },
+    {
+     "shop": "GamesPlanet DE",
+     "price": 28.78,
+     "regular": 31.98,
+     "cut": 10,
+     "url": "https://itad.link/0192576c-341b-70d1-87d1-3553e32fd16a/?app=bc8ok8"
+    },
+    {
+     "shop": "GamesPlanet US",
+     "price": 28.93,
+     "regular": 32.14,
+     "cut": 10,
+     "url": "https://itad.link/0192576c-5872-71e3-8f9b-9888cae7a347/?app=bc8ok8"
+    },
+    {
+     "shop": "PlayerLand",
+     "price": 28.99,
+     "regular": 31.98,
+     "cut": 9,
+     "url": "https://itad.link/01a15969-331b-715b-8f2f-8f375c5a983c/?app=bc8ok8"
+    },
+    {
+     "shop": "Muve",
+     "price": 31.9,
+     "regular": 31.9,
+     "cut": 0,
+     "url": "https://itad.link/01a187d3-d19a-7365-9a27-7b24c3f4cb5a/?app=bc8ok8"
+    },
+    {
+     "shop": "GameBillet",
+     "price": 31.98,
+     "regular": 31.98,
+     "cut": 0,
+     "url": "https://itad.link/0193dfaf-7a2d-716e-a74e-b87e91f65735/?app=bc8ok8"
+    },
+    {
+     "shop": "PlanetPlay",
+     "price": 31.98,
+     "regular": 31.98,
+     "cut": 0,
+     "url": "https://itad.link/01a1424d-8bc8-7002-9e51-93d83fd4e9a9/?app=bc8ok8"
+    },
+    {
+     "shop": "IndieGala Store",
+     "price": 31.98,
+     "regular": 31.98,
+     "cut": 0,
+     "url": "https://itad.link/01a1ea82-73b4-7137-8c5c-d275b144226d/?app=bc8ok8"
+    },
+    {
+     "shop": "JoyBuggy",
+     "price": 31.98,
+     "regular": 31.98,
+     "cut": 0,
+     "url": "https://itad.link/01a1f922-eeeb-72f3-b1ea-c68cea08281a/?app=bc8ok8"
+    },
+    {
+     "shop": "Playsum",
+     "price": 31.98,
+     "regular": 31.98,
+     "cut": 0,
+     "url": "https://itad.link/01a29dcf-3dcd-717d-ad31-db405871b854/?app=bc8ok8"
+    }
+   ],
+   "slug": "nightshade-512180"
+  },
+  {
+   "id": "345340",
+   "title": "The Grave Digger",
+   "price": 3.84,
+   "orig": 5.49,
+   "disc": 30,
+   "mc": 0,
+   "rating": "Mostly Positive",
+   "ratingPct": 74,
+   "ratingCount": 71,
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/345340/",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/345340/header.jpg",
+   "low": 0.73,
+   "shops": [
+    {
+     "shop": "Steam",
+     "price": 3.84,
+     "regular": 5.49,
+     "cut": 30,
+     "url": "https://itad.link/018d9386-6e41-725f-ab62-cc7ad23cc2b3/?app=bc8ok8"
+    }
+   ],
+   "slug": "the-grave-digger-345340"
   },
   {
    "id": "1117480",
@@ -9656,893 +10597,6 @@
     }
    ],
    "slug": "dead-hand-1117480"
-  },
-  {
-   "id": "108500",
-   "title": "Vessel",
-   "price": 1.69,
-   "orig": 4.99,
-   "disc": 66,
-   "mc": 0,
-   "rating": "Very Positive",
-   "ratingPct": 89,
-   "ratingCount": 437,
-   "store": "Steam",
-   "url": "https://store.steampowered.com/app/108500/",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108500/header.jpg",
-   "low": 0.74,
-   "shops": [
-    {
-     "shop": "Steam",
-     "price": 1.69,
-     "regular": 4.99,
-     "cut": 66,
-     "url": "https://itad.link/018d9386-ef21-72ef-97c4-03d29a1a670b/?app=bc8ok8"
-    },
-    {
-     "shop": "IndieGala Store",
-     "price": 3.99,
-     "regular": 4.99,
-     "cut": 20,
-     "url": "https://itad.link/018df077-0177-730d-8fb1-fc9d1d6806c1/?app=bc8ok8"
-    }
-   ],
-   "slug": "vessel-108500"
-  },
-  {
-   "id": "1610060",
-   "title": "Echoes",
-   "price": 2.39,
-   "orig": 3.99,
-   "disc": 40,
-   "mc": 0,
-   "rating": "Positive",
-   "ratingPct": 90,
-   "ratingCount": 30,
-   "store": "Steam",
-   "url": "https://store.steampowered.com/app/1610060/",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1610060/header.jpg",
-   "low": 0.78,
-   "shops": [
-    {
-     "shop": "Steam",
-     "price": 2.39,
-     "regular": 3.99,
-     "cut": 40,
-     "url": "https://itad.link/018d9386-562c-701d-8215-e1c817d4a4fc/?app=bc8ok8"
-    },
-    {
-     "shop": "GamesPlanet US",
-     "price": 2.42,
-     "regular": 9.32,
-     "cut": 74,
-     "url": "https://itad.link/018fc56c-50f9-728d-8edb-699d20adfcff/?app=bc8ok8"
-    },
-    {
-     "shop": "GreenManGaming",
-     "price": 2.46,
-     "regular": 9.99,
-     "cut": 75,
-     "url": "https://itad.link/018fc5c7-446a-70cd-8042-a112873cf4ed/?app=bc8ok8"
-    },
-    {
-     "shop": "GamesPlanet DE",
-     "price": 2.6,
-     "regular": 9.99,
-     "cut": 74,
-     "url": "https://itad.link/018fc590-347c-7368-a74d-a5b2f4971d90/?app=bc8ok8"
-    },
-    {
-     "shop": "GamesPlanet FR",
-     "price": 2.6,
-     "regular": 9.99,
-     "cut": 74,
-     "url": "https://itad.link/018fc590-2093-7152-a294-0cdbb5ffb1b2/?app=bc8ok8"
-    },
-    {
-     "shop": "GamesPlanet UK",
-     "price": 2.65,
-     "regular": 10.15,
-     "cut": 74,
-     "url": "https://itad.link/018fc56c-3cbb-7024-a460-22fa786aea6c/?app=bc8ok8"
-    },
-    {
-     "shop": "IndieGala Store",
-     "price": 2.99,
-     "regular": 9.99,
-     "cut": 70,
-     "url": "https://itad.link/018fc8db-1e9a-7000-91d5-4f789a2a2a9b/?app=bc8ok8"
-    },
-    {
-     "shop": "Dreamgame",
-     "price": 3,
-     "regular": 9.99,
-     "cut": 70,
-     "url": "https://itad.link/019247fa-1dc3-72c7-85b5-ed7d4c1df910/?app=bc8ok8"
-    },
-    {
-     "shop": "Fanatical",
-     "price": 8.59,
-     "regular": 9.99,
-     "cut": 14,
-     "url": "https://itad.link/018fc045-757e-7138-9193-5b91fd3962cd/?app=bc8ok8"
-    },
-    {
-     "shop": "Fanatical",
-     "price": 9,
-     "regular": 9,
-     "cut": 0,
-     "url": "https://itad.link/019271de-783f-7394-a258-f40499eef334/?app=bc8ok8"
-    },
-    {
-     "shop": "Humble Store",
-     "price": 9.99,
-     "regular": 9.99,
-     "cut": 0,
-     "url": "https://itad.link/0190510b-3fa0-7356-b1da-266617ed4814/?app=bc8ok8"
-    },
-    {
-     "shop": "Playsum",
-     "price": 9.99,
-     "regular": 9.99,
-     "cut": 0,
-     "url": "https://itad.link/019ffcf4-f390-70e7-a00f-a8778ccfb4ee/?app=bc8ok8"
-    },
-    {
-     "shop": "GamersGate",
-     "price": 9.99,
-     "regular": 9.99,
-     "cut": 0,
-     "url": "https://itad.link/018fc5b5-ed4d-7254-ab61-af421105f8c0/?app=bc8ok8"
-    }
-   ],
-   "slug": "echoes-1610060"
-  },
-  {
-   "id": "871190",
-   "title": "Hatch",
-   "price": 1.19,
-   "orig": 2.39,
-   "disc": 50,
-   "mc": 0,
-   "rating": "Very Positive",
-   "ratingPct": 94,
-   "ratingCount": 86,
-   "store": "Steam",
-   "url": "https://store.steampowered.com/app/871190/",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/871190/header.jpg",
-   "low": 0.47,
-   "shops": [
-    {
-     "shop": "Steam",
-     "price": 1.19,
-     "regular": 2.39,
-     "cut": 50,
-     "url": "https://itad.link/018d9386-71f6-72f1-a821-d40759969ea5/?app=bc8ok8"
-    }
-   ],
-   "slug": "hatch-871190"
-  },
-  {
-   "id": "358350",
-   "title": "Secret Agent",
-   "price": 0.84,
-   "orig": 4.99,
-   "disc": 83,
-   "mc": 0,
-   "rating": "Very Positive",
-   "ratingPct": 97,
-   "ratingCount": 72,
-   "store": "Steam",
-   "url": "https://store.steampowered.com/app/358350/",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/358350/header.jpg",
-   "low": 0.49,
-   "shops": [
-    {
-     "shop": "Steam",
-     "price": 0.84,
-     "regular": 4.99,
-     "cut": 83,
-     "url": "https://itad.link/018d9386-c341-7057-bfc5-495cc0028a65/?app=bc8ok8"
-    },
-    {
-     "shop": "GOG",
-     "price": 0.85,
-     "regular": 4.99,
-     "cut": 83,
-     "url": "https://itad.link/018d9386-c341-7057-bfc5-495cbfa542fd/?app=bc8ok8"
-    },
-    {
-     "shop": "ZOOM Platform",
-     "price": 3.49,
-     "regular": 4.65,
-     "cut": 25,
-     "url": "https://itad.link/019483fb-50ff-71ba-a31d-8880d696fcec/?app=bc8ok8"
-    },
-    {
-     "shop": "Fanatical",
-     "price": 4.49,
-     "regular": 4.99,
-     "cut": 10,
-     "url": "https://itad.link/018d9386-c341-7057-bfc5-495cc08d61c1/?app=bc8ok8"
-    }
-   ],
-   "slug": "secret-agent-358350"
-  },
-  {
-   "id": "270510",
-   "title": "EPOCH",
-   "price": 0.99,
-   "orig": 1.99,
-   "disc": 50,
-   "mc": 0,
-   "rating": "Very Positive",
-   "ratingPct": 83,
-   "ratingCount": 164,
-   "store": "Steam",
-   "url": "https://store.steampowered.com/app/270510/",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/270510/header.jpg",
-   "low": 0.31,
-   "shops": [
-    {
-     "shop": "Steam",
-     "price": 0.99,
-     "regular": 1.99,
-     "cut": 50,
-     "url": "https://itad.link/018d9386-5849-7334-823d-c9cbafcd8931/?app=bc8ok8"
-    }
-   ],
-   "slug": "epoch-270510"
-  },
-  {
-   "id": "245730",
-   "title": "Flashback",
-   "price": 1,
-   "orig": 9.99,
-   "disc": 90,
-   "mc": 0,
-   "rating": "Mostly Positive",
-   "ratingPct": 79,
-   "ratingCount": 505,
-   "store": "JoyBuggy",
-   "url": "https://itad.link/01a1f922-e348-7394-a0f4-1621d3f06741/?app=bc8ok8",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/245730/header.jpg",
-   "low": 0.75,
-   "shops": [
-    {
-     "shop": "JoyBuggy",
-     "price": 1,
-     "regular": 9.99,
-     "cut": 90,
-     "url": "https://itad.link/01a1f922-e348-7394-a0f4-1621d3f06741/?app=bc8ok8"
-    },
-    {
-     "shop": "GreenManGaming",
-     "price": 2.2,
-     "regular": 9.99,
-     "cut": 78,
-     "url": "https://itad.link/018d9386-655a-7077-82c1-c73416b3de47/?app=bc8ok8"
-    },
-    {
-     "shop": "Steam",
-     "price": 2.49,
-     "regular": 9.99,
-     "cut": 75,
-     "url": "https://itad.link/018d9386-655b-7176-9f17-de98bcfd49c4/?app=bc8ok8"
-    },
-    {
-     "shop": "Humble Store",
-     "price": 2.5,
-     "regular": 9.99,
-     "cut": 75,
-     "url": "https://itad.link/018d9386-655a-7077-82c1-c734185a7736/?app=bc8ok8"
-    },
-    {
-     "shop": "GamesPlanet US",
-     "price": 8.38,
-     "regular": 9.32,
-     "cut": 10,
-     "url": "https://itad.link/018d9386-655b-7176-9f17-de98b3f49640/?app=bc8ok8"
-    },
-    {
-     "shop": "GamesPlanet FR",
-     "price": 8.99,
-     "regular": 9.99,
-     "cut": 10,
-     "url": "https://itad.link/018d9386-655a-7077-82c1-c734135c8975/?app=bc8ok8"
-    },
-    {
-     "shop": "GamesPlanet DE",
-     "price": 8.99,
-     "regular": 9.99,
-     "cut": 10,
-     "url": "https://itad.link/018d9386-655a-7077-82c1-c734116a6578/?app=bc8ok8"
-    },
-    {
-     "shop": "GamesPlanet UK",
-     "price": 9.33,
-     "regular": 10.25,
-     "cut": 9,
-     "url": "https://itad.link/018d9386-655a-7077-82c1-c7340f5d47c3/?app=bc8ok8"
-    }
-   ],
-   "steamPrice": 2.49,
-   "slug": "flashback-245730"
-  },
-  {
-   "id": "3380320",
-   "title": "Minesweeper",
-   "price": 1.57,
-   "orig": 3.15,
-   "disc": 50,
-   "mc": 0,
-   "rating": "Positive",
-   "ratingPct": 85,
-   "ratingCount": 35,
-   "store": "Steam",
-   "url": "https://store.steampowered.com/app/3380320/",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3380320/header.jpg",
-   "low": 1.49,
-   "shops": [
-    {
-     "shop": "Steam",
-     "price": 1.57,
-     "regular": 3.15,
-     "cut": 50,
-     "url": "https://itad.link/0193f717-706c-724a-861c-5e03b34a5b1b/?app=bc8ok8"
-    }
-   ],
-   "slug": "minesweeper-3380320"
-  },
-  {
-   "id": "406860",
-   "title": "Blind",
-   "price": 2.45,
-   "orig": 24.5,
-   "disc": 90,
-   "mc": 0,
-   "rating": "Very Positive",
-   "ratingPct": 84,
-   "ratingCount": 881,
-   "store": "Steam",
-   "url": "https://store.steampowered.com/app/406860/",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/406860/header.jpg",
-   "low": 1.72,
-   "shops": [
-    {
-     "shop": "Steam",
-     "price": 2.45,
-     "regular": 24.5,
-     "cut": 90,
-     "url": "https://itad.link/018d9386-3309-7139-b726-d6fcd2c852ab/?app=bc8ok8"
-    },
-    {
-     "shop": "Humble Store",
-     "price": 3.25,
-     "regular": 24.99,
-     "cut": 87,
-     "url": "https://itad.link/018d9386-3309-7139-b726-d6fcd1fccc13/?app=bc8ok8"
-    }
-   ],
-   "slug": "blind-406860"
-  },
-  {
-   "id": "493080",
-   "title": "Card Quest",
-   "price": 4.09,
-   "orig": 8.19,
-   "disc": 50,
-   "mc": 0,
-   "rating": "Very Positive",
-   "ratingPct": 87,
-   "ratingCount": 335,
-   "store": "Steam",
-   "url": "https://store.steampowered.com/app/493080/",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/493080/header.jpg",
-   "low": 1.05,
-   "shops": [
-    {
-     "shop": "Steam",
-     "price": 4.09,
-     "regular": 8.19,
-     "cut": 50,
-     "url": "https://itad.link/018d9386-3a00-7160-8a32-b595401e5ed1/?app=bc8ok8"
-    }
-   ],
-   "slug": "card-quest-493080"
-  },
-  {
-   "id": "1258590",
-   "title": "Locked Up",
-   "price": 7.22,
-   "orig": 10.79,
-   "disc": 33,
-   "mc": 0,
-   "rating": "Mostly Positive",
-   "ratingPct": 76,
-   "ratingCount": 1335,
-   "store": "Steam",
-   "url": "https://store.steampowered.com/app/1258590/",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1258590/header.jpg",
-   "low": 2.15,
-   "shops": [
-    {
-     "shop": "Steam",
-     "price": 7.22,
-     "regular": 10.79,
-     "cut": 33,
-     "url": "https://itad.link/018d9386-8e37-722a-9789-4f7136025b91/?app=bc8ok8"
-    }
-   ],
-   "slug": "locked-up-1258590"
-  },
-  {
-   "id": "3505700",
-   "title": "Lobotomy",
-   "price": 4.15,
-   "orig": 5.19,
-   "disc": 20,
-   "mc": 0,
-   "rating": "Very Positive",
-   "ratingPct": 85,
-   "ratingCount": 56,
-   "store": "Steam",
-   "url": "https://store.steampowered.com/app/3505700/",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3505700/header.jpg",
-   "slug": "lobotomy-3505700"
-  },
-  {
-   "id": "1469370",
-   "title": "Lighthouse Keeper",
-   "price": 0.74,
-   "orig": 1.49,
-   "disc": 50,
-   "mc": 0,
-   "rating": "Very Positive",
-   "ratingPct": 80,
-   "ratingCount": 339,
-   "store": "Steam",
-   "url": "https://store.steampowered.com/app/1469370/",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1469370/header.jpg",
-   "low": 0.49,
-   "shops": [
-    {
-     "shop": "Steam",
-     "price": 0.74,
-     "regular": 1.49,
-     "cut": 50,
-     "url": "https://itad.link/018d9386-8d15-7316-9d2e-9437125993b4/?app=bc8ok8"
-    }
-   ],
-   "slug": "lighthouse-keeper-1469370"
-  },
-  {
-   "id": "281860",
-   "title": "RefleX",
-   "price": 3.89,
-   "orig": 7.79,
-   "disc": 50,
-   "mc": 0,
-   "rating": "Very Positive",
-   "ratingPct": 93,
-   "ratingCount": 125,
-   "store": "Steam",
-   "url": "https://store.steampowered.com/app/281860/",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/281860/header.jpg",
-   "low": 0.85,
-   "shops": [
-    {
-     "shop": "Steam",
-     "price": 3.89,
-     "regular": 7.79,
-     "cut": 50,
-     "url": "https://itad.link/018d9386-b7c1-7398-b2e3-99386ca391f2/?app=bc8ok8"
-    }
-   ],
-   "slug": "reflex-281860"
-  },
-  {
-   "id": "555320",
-   "title": "Never give up!",
-   "price": 2.44,
-   "orig": 4.89,
-   "disc": 50,
-   "mc": 0,
-   "rating": "Very Positive",
-   "ratingPct": 87,
-   "ratingCount": 177,
-   "store": "Steam",
-   "url": "https://store.steampowered.com/app/555320/",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/555320/header.jpg",
-   "low": 0.87,
-   "shops": [
-    {
-     "shop": "Steam",
-     "price": 2.44,
-     "regular": 4.89,
-     "cut": 50,
-     "url": "https://itad.link/018d9386-a118-7056-9b13-51e61cc3cdc4/?app=bc8ok8"
-    }
-   ],
-   "slug": "never-give-up-555320"
-  },
-  {
-   "id": "1269520",
-   "title": "Let Me Out",
-   "price": 1.5,
-   "orig": 9.99,
-   "disc": 85,
-   "mc": 0,
-   "rating": "Very Positive",
-   "ratingPct": 81,
-   "ratingCount": 81,
-   "store": "Dreamgame",
-   "url": "https://itad.link/019247fa-1dee-7069-a3c1-9f5f216c71bf/?app=bc8ok8",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1269520/header.jpg",
-   "low": 1.44,
-   "shops": [
-    {
-     "shop": "Dreamgame",
-     "price": 1.5,
-     "regular": 5.99,
-     "cut": 75,
-     "url": "https://itad.link/019247fa-1dee-7069-a3c1-9f5f216c71bf/?app=bc8ok8"
-    },
-    {
-     "shop": "GamesPlanet US",
-     "price": 1.97,
-     "regular": 9.32,
-     "cut": 79,
-     "url": "https://itad.link/019132a1-e9fb-728f-9dad-f8f2f19e46e5/?app=bc8ok8"
-    },
-    {
-     "shop": "GamesPlanet DE",
-     "price": 2.12,
-     "regular": 9.99,
-     "cut": 79,
-     "url": "https://itad.link/019132a6-1a47-71ab-8a3d-3d3a965143ab/?app=bc8ok8"
-    },
-    {
-     "shop": "GamesPlanet FR",
-     "price": 2.12,
-     "regular": 9.99,
-     "cut": 79,
-     "url": "https://itad.link/019132a6-077e-7156-b413-48dd076ef5aa/?app=bc8ok8"
-    },
-    {
-     "shop": "GamesPlanet UK",
-     "price": 2.28,
-     "regular": 10.73,
-     "cut": 79,
-     "url": "https://itad.link/01913293-bf73-7182-a025-a1bf08fe49c4/?app=bc8ok8"
-    },
-    {
-     "shop": "Steam",
-     "price": 2.49,
-     "regular": 9.99,
-     "cut": 75,
-     "url": "https://itad.link/01913281-488f-73f9-82b6-2c2cbd2ae8da/?app=bc8ok8"
-    },
-    {
-     "shop": "Humble Store",
-     "price": 2.5,
-     "regular": 9.99,
-     "cut": 75,
-     "url": "https://itad.link/01912da1-40fb-737a-adb1-feedcbca2874/?app=bc8ok8"
-    },
-    {
-     "shop": "GamersGate",
-     "price": 2.5,
-     "regular": 9.99,
-     "cut": 75,
-     "url": "https://itad.link/01913338-ad4b-7105-a061-8965880d97cc/?app=bc8ok8"
-    },
-    {
-     "shop": "Fanatical",
-     "price": 8.29,
-     "regular": 9.99,
-     "cut": 17,
-     "url": "https://itad.link/01913293-d6f4-736b-b87e-b46185a74f65/?app=bc8ok8"
-    },
-    {
-     "shop": "GameBillet",
-     "price": 9.47,
-     "regular": 9.99,
-     "cut": 5,
-     "url": "https://itad.link/0192246d-577e-71cc-80ec-cb308906ce44/?app=bc8ok8"
-    },
-    {
-     "shop": "GreenManGaming",
-     "price": 9.99,
-     "regular": 9.99,
-     "cut": 0,
-     "url": "https://itad.link/019132af-1ec0-73fc-8ee9-65739dd3651f/?app=bc8ok8"
-    },
-    {
-     "shop": "Playsum",
-     "price": 9.99,
-     "regular": 9.99,
-     "cut": 0,
-     "url": "https://itad.link/019a9b2b-8dd6-7314-8aa9-f6ec2f2e15e0/?app=bc8ok8"
-    },
-    {
-     "shop": "IndieGala Store",
-     "price": 9.99,
-     "regular": 9.99,
-     "cut": 0,
-     "url": "https://itad.link/019131b4-6887-7254-b6b4-6c507e1c413f/?app=bc8ok8"
-    }
-   ],
-   "steamPrice": 2.49,
-   "slug": "let-me-out-1269520"
-  },
-  {
-   "id": "3076400",
-   "title": "Tech Store Simulator",
-   "price": 3.9,
-   "orig": 9.75,
-   "disc": 60,
-   "mc": 0,
-   "rating": "Positive",
-   "ratingPct": 88,
-   "ratingCount": 18,
-   "store": "Steam",
-   "url": "https://store.steampowered.com/app/3076400/",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3076400/header.jpg",
-   "low": 3.9,
-   "shops": [
-    {
-     "shop": "Steam",
-     "price": 3.9,
-     "regular": 9.75,
-     "cut": 60,
-     "url": "https://itad.link/01919ed0-3255-72bd-b1cf-6aab588967aa/?app=bc8ok8"
-    }
-   ],
-   "slug": "tech-store-simulator-3076400"
-  },
-  {
-   "id": "1736270",
-   "title": "They Are Coming!",
-   "price": 2.84,
-   "orig": 9.49,
-   "disc": 70,
-   "mc": 0,
-   "rating": "Very Positive",
-   "ratingPct": 90,
-   "ratingCount": 666,
-   "store": "Steam",
-   "url": "https://store.steampowered.com/app/1736270/",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1736270/header.jpg",
-   "low": 0.78,
-   "shops": [
-    {
-     "shop": "Steam",
-     "price": 2.84,
-     "regular": 9.49,
-     "cut": 70,
-     "url": "https://itad.link/018d9386-dd28-732d-bfbf-1d3164c16b08/?app=bc8ok8"
-    },
-    {
-     "shop": "GreenManGaming",
-     "price": 9.49,
-     "regular": 9.49,
-     "cut": 0,
-     "url": "https://itad.link/018d9386-dd28-732d-bfbf-1d31649e32c8/?app=bc8ok8"
-    },
-    {
-     "shop": "JoyBuggy",
-     "price": 9.49,
-     "regular": 9.49,
-     "cut": 0,
-     "url": "https://itad.link/01a1f922-fe9b-725d-8d68-66c2f6262ff7/?app=bc8ok8"
-    },
-    {
-     "shop": "Humble Store",
-     "price": 9.49,
-     "regular": 9.49,
-     "cut": 0,
-     "url": "https://itad.link/018d9386-dd28-732d-bfbf-1d3166e67b70/?app=bc8ok8"
-    },
-    {
-     "shop": "Epic Game Store",
-     "price": 9.99,
-     "regular": 9.99,
-     "cut": 0,
-     "url": "https://itad.link/018d959d-e036-7030-9515-2e235a614383/?app=bc8ok8"
-    }
-   ],
-   "slug": "they-are-coming-1736270"
-  },
-  {
-   "id": "1401150",
-   "title": "Black Hole Simulator",
-   "price": 0.99,
-   "orig": 1.99,
-   "disc": 50,
-   "mc": 0,
-   "rating": "Positive",
-   "ratingPct": 90,
-   "ratingCount": 40,
-   "store": "Steam",
-   "url": "https://store.steampowered.com/app/1401150/",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1401150/header.jpg",
-   "low": 0.39,
-   "shops": [
-    {
-     "shop": "Steam",
-     "price": 0.99,
-     "regular": 1.99,
-     "cut": 50,
-     "url": "https://itad.link/018d9386-31fa-71e5-bb54-e5bd375b03c3/?app=bc8ok8"
-    }
-   ],
-   "slug": "black-hole-simulator-1401150"
-  },
-  {
-   "id": "539270",
-   "title": "Mahjong",
-   "price": 0.99,
-   "orig": 9.99,
-   "disc": 90,
-   "mc": 0,
-   "rating": "Very Positive",
-   "ratingPct": 84,
-   "ratingCount": 617,
-   "store": "Steam",
-   "url": "https://store.steampowered.com/app/539270/",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/539270/header.jpg",
-   "low": 0.79,
-   "shops": [
-    {
-     "shop": "Steam",
-     "price": 0.99,
-     "regular": 9.99,
-     "cut": 90,
-     "url": "https://itad.link/018d9386-9207-73cf-9217-0c15d17a92fc/?app=bc8ok8"
-    }
-   ],
-   "slug": "mahjong-539270"
-  },
-  {
-   "id": "1098670",
-   "title": "CHAIN SAW",
-   "price": 0.51,
-   "orig": 0.99,
-   "disc": 48,
-   "mc": 0,
-   "rating": "Very Positive",
-   "ratingPct": 94,
-   "ratingCount": 59,
-   "store": "Steam",
-   "url": "https://store.steampowered.com/app/1098670/",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1098670/header.jpg",
-   "low": 0.5,
-   "shops": [
-    {
-     "shop": "Steam",
-     "price": 0.51,
-     "regular": 0.99,
-     "cut": 48,
-     "url": "https://itad.link/018d9386-797e-739c-84f3-70a88f3a6760/?app=bc8ok8"
-    }
-   ],
-   "slug": "chain-saw-1098670"
-  },
-  {
-   "id": "727530",
-   "title": "Expelled",
-   "price": 0.74,
-   "orig": 4.99,
-   "disc": 85,
-   "mc": 82,
-   "rating": "Very Positive",
-   "ratingPct": 93,
-   "ratingCount": 232,
-   "store": "Steam",
-   "url": "https://store.steampowered.com/app/727530/",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/727530/header.jpg",
-   "low": 0.22,
-   "shops": [
-    {
-     "shop": "Steam",
-     "price": 0.74,
-     "regular": 4.99,
-     "cut": 85,
-     "url": "https://itad.link/018d9386-5cf1-733e-a96b-3c0fa53b6127/?app=bc8ok8"
-    }
-   ],
-   "slug": "expelled-727530"
-  },
-  {
-   "id": "707140",
-   "title": "Chess",
-   "price": 5.19,
-   "orig": 24.5,
-   "disc": 79,
-   "mc": 0,
-   "rating": "Mostly Positive",
-   "ratingPct": 78,
-   "ratingCount": 119,
-   "store": "Steam",
-   "url": "https://itad.link/01a01adc-033f-72c9-bc37-32eca8e569a4/?app=bc8ok8",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/707140/header.jpg",
-   "low": 4.67,
-   "shops": [
-    {
-     "shop": "Steam",
-     "price": 5.19,
-     "regular": 5.19,
-     "cut": 0,
-     "url": "https://itad.link/01a01adc-033f-72c9-bc37-32eca8e569a4/?app=bc8ok8"
-    },
-    {
-     "shop": "Steam",
-     "price": 17.15,
-     "regular": 24.5,
-     "cut": 30,
-     "url": "https://itad.link/018d9386-7995-7335-a48d-4315e3438635/?app=bc8ok8"
-    }
-   ],
-   "steamPrice": 17.15,
-   "slug": "chess-707140"
-  },
-  {
-   "id": "974870",
-   "title": "FIREWORK",
-   "price": 1.99,
-   "orig": 4.99,
-   "disc": 60,
-   "mc": 0,
-   "rating": "Very Positive",
-   "ratingPct": 92,
-   "ratingCount": 574,
-   "store": "Steam",
-   "url": "https://store.steampowered.com/app/974870/",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/974870/header.jpg",
-   "low": 0.99,
-   "shops": [
-    {
-     "shop": "Steam",
-     "price": 1.99,
-     "regular": 4.99,
-     "cut": 60,
-     "url": "https://itad.link/018d9386-63f0-713f-9cb9-807f22b2bcbb/?app=bc8ok8"
-    }
-   ],
-   "slug": "firework-974870"
-  },
-  {
-   "id": "5166890",
-   "title": "Post Office: Tidy Up!",
-   "price": 3.11,
-   "orig": 5.19,
-   "disc": 40,
-   "mc": 0,
-   "rating": "Very Positive",
-   "ratingPct": 86,
-   "ratingCount": 115,
-   "store": "Steam",
-   "url": "https://store.steampowered.com/app/5166890/",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166890/header.jpg",
-   "low": 3.11,
-   "shops": [
-    {
-     "shop": "Steam",
-     "price": 3.11,
-     "regular": 5.19,
-     "cut": 40,
-     "url": "https://itad.link/01a09b56-7b91-7084-98f9-9f11d675109e/?app=bc8ok8"
-    },
-    {
-     "shop": "Steam",
-     "price": 3.94,
-     "regular": 5.64,
-     "cut": 30,
-     "url": "https://itad.link/01a0d46e-8507-724d-ba87-4d06d76dc898/?app=bc8ok8"
-    }
-   ],
-   "slug": "post-office-tidy-up-5166890"
   },
   {
    "id": "1091500",
@@ -10612,195 +10666,61 @@
    "slug": "cyberpunk-2077-1091500"
   },
   {
-   "id": "3321460",
-   "title": "Crimson Desert Enhanced",
-   "price": 53.87,
-   "orig": 69.99,
-   "disc": 23,
-   "mc": 0,
-   "rating": null,
-   "ratingPct": 0,
-   "ratingCount": 0,
-   "store": "Zapagames",
-   "url": "https://itad.link/01a199c6-ef50-735b-a547-8515f30c8a95/?app=bc8ok8",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg?t=1798107232",
-   "low": 43.29,
-   "shops": [
-    {
-     "shop": "Zapagames",
-     "price": 53.87,
-     "regular": 53.87,
-     "cut": 0,
-     "url": "https://itad.link/01a199c6-ef50-735b-a547-8515f30c8a95/?app=bc8ok8"
-    },
-    {
-     "shop": "Microsoft Store",
-     "price": 55.99,
-     "regular": 69.99,
-     "cut": 20,
-     "url": "https://itad.link/019d1a9a-67f4-7175-83dd-a8fe90d6c0dc/?app=bc8ok8"
-    },
-    {
-     "shop": "Steam",
-     "price": 55.99,
-     "regular": 69.99,
-     "cut": 20,
-     "url": "https://itad.link/019d081e-8af0-737a-8ab1-d79934db7269/?app=bc8ok8"
-    },
-    {
-     "shop": "GamesPlanet US",
-     "price": 58.75,
-     "regular": 65.27,
-     "cut": 10,
-     "url": "https://itad.link/019a543f-6c83-7193-90b4-6b84a91eb8b7/?app=bc8ok8"
-    },
-    {
-     "shop": "Fanatical",
-     "price": 59.49,
-     "regular": 69.99,
-     "cut": 15,
-     "url": "https://itad.link/019d082f-aada-70fb-8b98-09c9aaeafd00/?app=bc8ok8"
-    },
-    {
-     "shop": "GamesPlanet FR",
-     "price": 62.99,
-     "regular": 69.99,
-     "cut": 10,
-     "url": "https://itad.link/019a543f-5939-7053-9ef0-223cdfbc67e7/?app=bc8ok8"
-    },
-    {
-     "shop": "GamesPlanet DE",
-     "price": 62.99,
-     "regular": 69.99,
-     "cut": 10,
-     "url": "https://itad.link/019a543f-639c-73f3-ba60-7d695942659f/?app=bc8ok8"
-    },
-    {
-     "shop": "GamesPlanet UK",
-     "price": 65.64,
-     "regular": 65.64,
-     "cut": 0,
-     "url": "https://itad.link/019a543f-4e0e-725d-95c0-30033b737e0a/?app=bc8ok8"
-    },
-    {
-     "shop": "Dreamgame",
-     "price": 69.99,
-     "regular": 69.99,
-     "cut": 0,
-     "url": "https://itad.link/019cb8ad-4612-71cf-a067-2747c9892ae7/?app=bc8ok8"
-    },
-    {
-     "shop": "Epic Game Store",
-     "price": 69.99,
-     "regular": 69.99,
-     "cut": 0,
-     "url": "https://itad.link/019d0862-88dc-732b-a568-a9b1e3e354f6/?app=bc8ok8"
-    },
-    {
-     "shop": "Muve",
-     "price": 71.9,
-     "regular": 71.9,
-     "cut": 0,
-     "url": "https://itad.link/01a12255-5ddc-7157-8740-e4ed76fc66cd/?app=bc8ok8"
-    },
-    {
-     "shop": "Muve",
-     "price": 72.53,
-     "regular": 72.53,
-     "cut": 0,
-     "url": "https://itad.link/019eb6e5-08ab-7165-b5e7-f52332480a80/?app=bc8ok8"
-    },
-    {
-     "shop": "Muve",
-     "price": 74.9,
-     "regular": 74.9,
-     "cut": 0,
-     "url": "https://itad.link/019eb6e5-0762-71af-b925-4b10c64f77ca/?app=bc8ok8"
-    }
-   ],
-   "steamPrice": 55.99,
-   "slug": "crimson-desert-enhanced-3321460"
-  },
-  {
-   "id": "3768760",
-   "title": "007 First Light",
-   "price": 34.99,
-   "orig": 69.99,
-   "disc": 50,
+   "id": "1326470",
+   "title": "Sons Of The Forest",
+   "price": 7.82,
+   "orig": 28.99,
+   "disc": 73,
    "mc": 0,
    "rating": null,
    "ratingPct": 0,
    "ratingCount": 0,
    "store": "Steam",
-   "url": "https://store.steampowered.com/app/3768760/",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/dbe86ebd2edb4c77d113e9e2feefeb90189fabc9/header.jpg?t=1796919836",
-   "low": 28.02,
+   "url": "https://store.steampowered.com/app/1326470/",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
+   "low": 7.82,
    "shops": [
     {
-     "shop": "Epic Game Store",
-     "price": 34.99,
-     "regular": 69.99,
-     "cut": 50,
-     "url": "https://itad.link/019e69cb-1670-71c4-bcf7-d1071789d8cc/?app=bc8ok8"
-    },
-    {
-     "shop": "Microsoft Store",
-     "price": 34.99,
-     "regular": 69.99,
-     "cut": 50,
-     "url": "https://itad.link/019e7a07-379b-70bb-91fc-c9cb319baf6c/?app=bc8ok8"
-    },
-    {
      "shop": "Steam",
-     "price": 34.99,
-     "regular": 69.99,
-     "cut": 50,
-     "url": "https://itad.link/019e69bc-838e-70b8-980b-d68588260bee/?app=bc8ok8"
-    },
-    {
-     "shop": "WinGameStore",
-     "price": 37.3,
-     "regular": 74.6,
-     "cut": 50,
-     "url": "https://itad.link/019e6f7b-a3bf-704d-89fa-60fe02eba246/?app=bc8ok8"
-    },
-    {
-     "shop": "WinGameStore",
-     "price": 55.95,
-     "regular": 65.27,
-     "cut": 14,
-     "url": "https://itad.link/019aefde-9d7e-71e2-8b63-8b28b5b9c020/?app=bc8ok8"
-    },
-    {
-     "shop": "Fanatical",
-     "price": 62.99,
-     "regular": 69.99,
-     "cut": 10,
-     "url": "https://itad.link/019ac519-0c46-7264-912e-0955aa4c2df7/?app=bc8ok8"
-    },
-    {
-     "shop": "JoyBuggy",
-     "price": 69.99,
-     "regular": 69.99,
-     "cut": 0,
-     "url": "https://itad.link/01a1f922-d353-7077-b882-cc06ecba2a2d/?app=bc8ok8"
-    },
-    {
-     "shop": "Microsoft Store",
-     "price": 79.99,
-     "regular": 79.99,
-     "cut": 0,
-     "url": "https://itad.link/019e7a19-0804-7093-ad84-2afc78fd4ba6/?app=bc8ok8"
+     "price": 7.82,
+     "regular": 28.99,
+     "cut": 73,
+     "url": "https://itad.link/018d9386-cd37-7029-b485-1dac468a2a15/?app=bc8ok8"
     }
    ],
-   "slug": "007-first-light-3768760"
+   "slug": "sons-of-the-forest-1326470"
+  },
+  {
+   "id": "2406770",
+   "title": "Bodycam",
+   "price": 24.99,
+   "orig": 33.32,
+   "disc": 25,
+   "mc": 0,
+   "rating": null,
+   "ratingPct": 0,
+   "ratingCount": 0,
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/2406770/",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
+   "low": 24.99,
+   "shops": [
+    {
+     "shop": "Steam",
+     "price": 24.99,
+     "regular": 33.32,
+     "cut": 25,
+     "url": "https://itad.link/018ff4fc-4037-7076-8365-012f9a4f30f4/?app=bc8ok8"
+    }
+   ],
+   "slug": "bodycam-2406770"
   },
   {
    "id": "1144200",
    "title": "Ready or Not",
-   "price": 16.22,
+   "price": 16.26,
    "orig": 49.99,
-   "disc": 68,
+   "disc": 67,
    "mc": 0,
    "rating": null,
    "ratingPct": 0,
@@ -10812,8 +10732,8 @@
    "shops": [
     {
      "shop": "WinGameStore",
-     "price": 16.22,
-     "regular": 46.62,
+     "price": 16.26,
+     "regular": 46.74,
      "cut": 65,
      "url": "https://itad.link/018d9386-b6ea-7206-a035-33c0def24cd0/?app=bc8ok8"
     },
@@ -10826,8 +10746,8 @@
     },
     {
      "shop": "GamesPlanet US",
-     "price": 17.45,
-     "regular": 46.62,
+     "price": 17.49,
+     "regular": 46.74,
      "cut": 63,
      "url": "https://itad.link/019eff4f-7d76-7155-9920-cd9fdafdaf2e/?app=bc8ok8"
     },
@@ -10938,8 +10858,8 @@
     },
     {
      "shop": "GamesPlanet UK",
-     "price": 20.12,
-     "regular": 53.7,
+     "price": 20.17,
+     "regular": 53.82,
      "cut": 63,
      "url": "https://itad.link/019eff4f-593b-70a5-ae0b-331b1b0d1ca7/?app=bc8ok8"
     },
@@ -10969,49 +10889,137 @@
    "slug": "ready-or-not-1144200"
   },
   {
-   "id": "814380",
-   "title": "Sekiro™: Shadows Die Twice - GOTY Edition",
-   "price": 29.99,
-   "orig": 59.99,
+   "id": "2483190",
+   "title": "Forza Horizon 6",
+   "price": 52.49,
+   "orig": 69.99,
+   "disc": 25,
+   "mc": 0,
+   "rating": null,
+   "ratingPct": 0,
+   "ratingCount": 0,
+   "store": "Steam",
+   "url": "https://store.steampowered.com/app/2483190/",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/27abb1584a118d50d0e3950fd48d557c51981db7/header.jpg?t=1797379308",
+   "low": 52.49,
+   "shops": [
+    {
+     "shop": "Microsoft Store",
+     "price": 52.49,
+     "regular": 69.99,
+     "cut": 25,
+     "url": "https://itad.link/019e467e-58fe-7380-837d-abd2d2fb7391/?app=bc8ok8"
+    },
+    {
+     "shop": "Steam",
+     "price": 52.49,
+     "regular": 69.99,
+     "cut": 25,
+     "url": "https://itad.link/019e3e64-35ae-726a-a5d1-5bd179d27e91/?app=bc8ok8"
+    },
+    {
+     "shop": "PlayerLand",
+     "price": 60.49,
+     "regular": 69.99,
+     "cut": 14,
+     "url": "https://itad.link/019eb6e3-d2b8-70c4-9bd0-66477b911871/?app=bc8ok8"
+    },
+    {
+     "shop": "Muve",
+     "price": 62.53,
+     "regular": 62.53,
+     "cut": 0,
+     "url": "https://itad.link/019eb6e5-088b-726e-a62b-ba0aeb81088f/?app=bc8ok8"
+    },
+    {
+     "shop": "GamesPlanet DE",
+     "price": 62.99,
+     "regular": 69.99,
+     "cut": 10,
+     "url": "https://itad.link/019e3ea1-0452-70ce-9dab-a4f7d0a9b84b/?app=bc8ok8"
+    },
+    {
+     "shop": "GamesPlanet FR",
+     "price": 62.99,
+     "regular": 69.99,
+     "cut": 10,
+     "url": "https://itad.link/019e3ea0-bfa6-705e-ab61-b0aa74c9043e/?app=bc8ok8"
+    },
+    {
+     "shop": "GamesPlanet UK",
+     "price": 64.59,
+     "regular": 71.77,
+     "cut": 10,
+     "url": "https://itad.link/019e3ea0-7932-735c-a261-8270bf1538c5/?app=bc8ok8"
+    },
+    {
+     "shop": "Muve",
+     "price": 65.9,
+     "regular": 65.9,
+     "cut": 0,
+     "url": "https://itad.link/01a21c44-b4b4-70fb-83ba-b4ffd89d36c0/?app=bc8ok8"
+    },
+    {
+     "shop": "Fanatical",
+     "price": 69.99,
+     "regular": 69.99,
+     "cut": 0,
+     "url": "https://itad.link/01a2a2d1-a232-717d-bed6-f1209c3ecad8/?app=bc8ok8"
+    }
+   ],
+   "slug": "forza-horizon-6-2483190"
+  },
+  {
+   "id": "252490",
+   "title": "Rust",
+   "price": 19.99,
+   "orig": 39.99,
    "disc": 50,
    "mc": 0,
    "rating": null,
    "ratingPct": 0,
    "ratingCount": 0,
    "store": "Steam",
-   "url": "https://store.steampowered.com/app/814380/",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
-   "low": 29.99,
+   "url": "https://store.steampowered.com/app/252490/",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
+   "low": 6.45,
    "shops": [
     {
      "shop": "Steam",
-     "price": 29.99,
-     "regular": 59.99,
+     "price": 19.99,
+     "regular": 39.99,
      "cut": 50,
-     "url": "https://itad.link/018d9386-c357-704e-9727-309e623efdc3/?app=bc8ok8"
+     "url": "https://itad.link/018d9386-bf94-737b-97bb-ee438534adb7/?app=bc8ok8"
+    },
+    {
+     "shop": "GreenManGaming",
+     "price": 20,
+     "regular": 39.99,
+     "cut": 50,
+     "url": "https://itad.link/019fd251-039b-73c1-9c1a-c7d5ba04cd50/?app=bc8ok8"
     }
    ],
-   "slug": "sekirotm-shadows-die-twice-goty-edition-814380"
+   "slug": "rust-252490"
   }
  ],
  "free": [
   {
-   "title": "Mystery Game 12 - Holiday Sale 2026",
+   "title": "Monument Valley 3",
    "orig": 0.0,
    "start": "2026-12-27T16:00:00.000Z",
    "end": "2026-12-28T16:00:00.000Z",
+   "now": true,
+   "img": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-128ta.png",
+   "url": "https://store.epicgames.com/fi/p/monument-valley-3-e8f642"
+  },
+  {
+   "title": "Mystery Game 13 - Holiday Sale 2026",
+   "orig": 0.0,
+   "start": "2026-12-28T16:00:00.000Z",
+   "end": "2026-12-29T16:00:00.000Z",
    "now": false,
    "img": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
    "url": "https://store.epicgames.com/fi/p/[]"
-  },
-  {
-   "title": "UNBEATABLE",
-   "orig": 0.0,
-   "start": "2026-12-26T16:00:00.000Z",
-   "end": "2026-12-27T16:00:00.000Z",
-   "now": true,
-   "img": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1cwd2.jpg",
-   "url": "https://store.epicgames.com/fi/p/unbeatable-e0ea49"
   }
  ]
 }
